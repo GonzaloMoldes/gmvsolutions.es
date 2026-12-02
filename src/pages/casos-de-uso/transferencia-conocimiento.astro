@@ -11,6 +11,14 @@ import { faqPageSchema, type FaqItem } from '../../lib/seo';
 // PLAN_SIMPLIFICACION_EDITORIAL_WEB_2026-08.md).
 const faqs: FaqItem[] = [
   {
+    q: '¿Cómo se prepara el relevo generacional en una planta?',
+    a: 'Con un año de margen si es posible: primero se identifican los procesos que solo domina quien se jubila, después se capturan en el puesto mientras trabaja y, en los últimos meses, quien le sustituye los ejecuta con el veterano todavía delante para corregir lo que falte. El calendario completo está en nuestra guía de relevo generacional en la industria.',
+  },
+  {
+    q: '¿Qué papel tiene la inteligencia artificial?',
+    a: 'Quitar el trabajo pesado. Si ya existe un Word, un PDF o un vídeo del experto trabajando, la inteligencia artificial propone el procedimiento troceado en pasos, que queda en revisión hasta que alguien de la empresa lo aprueba. La IA ordena y redacta; decidir qué es correcto sigue siendo cosa de las personas.',
+  },
+  {
     q: '¿Cuándo hay que capturar el conocimiento de alguien que se va?',
     a: 'Antes de que se vaya, y con margen. Si sabes que alguien se jubila en seis meses, el momento es ahora: documentar con la persona delante y en la máquina es incomparablemente más barato que reconstruirlo después. Lo que nunca funciona es la sesión maratoniana de despedida la última semana.',
   },
@@ -32,15 +40,15 @@ const schema = [faqPageSchema(faqs), {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "REELEVO — Transferencia de conocimiento operativo",
-  "description": "Cómo REELEVO ayuda a capturar el conocimiento operativo del experto antes de que se pierda en planta.",
+  "description": "Cómo REELEVO ayuda a preparar el relevo generacional: capturar el conocimiento operativo del experto antes de que se jubile y dejarlo en el puesto.",
   "url": "https://www.gmvsolutions.es/casos-de-uso/transferencia-conocimiento/",
   "isPartOf": { "@id": "https://www.gmvsolutions.es/#organization" }
 }];
 ---
 
 <BaseLayout
-  title="Transferencia de conocimiento industrial | REELEVO"
-  description="Captura lo que sabe el experto en instrucciones de trabajo antes de que se vaya. Y si ya se ha ido, reconstruye el procedimiento desde quien se quedó."
+  title="Relevo generacional y transferencia de conocimiento"
+  description="Prepara el relevo generacional en tu planta: captura con ayuda de IA lo que sabe el experto antes de que se jubile y déjalo en el puesto."
   canonical="https://www.gmvsolutions.es/casos-de-uso/transferencia-conocimiento/"
   ogTitle="REELEVO — Transferencia de conocimiento operativo | Captura antes de que se vayan"
   ogDescription="Tu mejor técnico se jubila en 6 meses. REELEVO captura su conocimiento operativo antes de que desaparezca. En 30 minutos por proceso, con el móvil."
@@ -69,6 +77,8 @@ const schema = [faqPageSchema(faqs), {
   .timeline-content { padding-top: 12px; }
   .timeline-heading { font-family: 'Oswald', sans-serif; font-size: .95rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; color: var(--white); }
   .timeline-desc { font-size: .95rem; color: var(--gray); line-height: 1.6; }
+  .risk-link { margin-top: 14px; font-size: .85rem; }
+  .risk-link a { color: var(--orange-ink); font-weight: 500; }
   .step-card-number { font-family: 'Oswald', sans-serif; font-size: 2rem; font-weight: 700; color: var(--orange-ink); margin-bottom: 16px; }
   @media(max-width:960px) { .risk-grid { grid-template-columns: 1fr; } }
   @media(max-width:600px) {
@@ -80,9 +90,9 @@ const schema = [faqPageSchema(faqs), {
 
 <!-- PAGE HERO -->
 <section class="page-hero">
-  <div class="eyebrow fade-up">Transferencia de conocimiento industrial</div>
+  <div class="eyebrow fade-up">Transferencia de conocimiento y relevo generacional</div>
   <h1 class="fade-up delay-1">Tu mejor técnico se jubila <br>en 6 meses. <em>¿Qué pasará <br>cuando se vaya?</em></h1>
-  <p class="fade-up delay-2">Lleva 20 años en esa planta. Sabe cómo arrancar la línea en invierno, qué hacer cuando el sensor de presión da falsos positivos, qué pasos nunca hay que seguir en ese orden. Ese conocimiento no está en ningún manual: está en su cabeza. Documentar esos procesos es clave para que ese saber hacer no se pierda.</p>
+  <p class="fade-up delay-2">Lleva 20 años en esa planta. Sabe cómo arrancar la línea en invierno, qué hacer cuando el sensor de presión da falsos positivos, qué pasos nunca hay que seguir en ese orden. Ese conocimiento no está en ningún manual: está en su cabeza. Documentar esos procesos antes de su jubilación es la base de un relevo generacional que no dependa de la suerte.</p>
   <div class="hero-cta-group fade-up delay-3">
     <a href="https://app.gmvsolutions.es/registro" class="btn-primary"
        data-cta data-cta-intent="registro" data-cta-location="hero" data-cta-trigger="04" data-cta-label="Registrarme en REELEVO">Registrarme en REELEVO</a>
@@ -127,6 +137,7 @@ const schema = [faqPageSchema(faqs), {
         <div class="risk-card-title">Jubilaciones previstas que nadie prepara</div>
         <div class="scenario-before"><strong>Sin REELEVO:</strong> Cuando se va, se lleva el conocimiento.</div>
         <div class="scenario-after"><strong>Con REELEVO:</strong> 30 minutos por proceso. <strong>Empieza hoy.</strong></div>
+        <p class="risk-link"><a href="/blog/relevo-generacional-industria/">Cómo preparar el relevo generacional →</a></p>
       </div>
 
       <div class="risk-card">

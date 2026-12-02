@@ -1,0 +1,1772 @@
+{
+ "fecha": "2026-12-02",
+ "descripcion": "Articulo nuevo /blog/relevo-generacional-industria/ (cluster conocimiento): relevo generacional, jubilacion e IA. Enlaces desde 3 articulos y «relevo generacional» en las FAQ de RRHH y gerencia.",
+ "crear": [
+  {
+   "_id": "articulo-relevo-generacional-industria",
+   "_type": "articulo",
+   "title": "Relevo generacional en la industria: cómo no perder el conocimiento de quien se jubila",
+   "seoTitle": "Relevo generacional en la industria: cómo prepararlo",
+   "slug": {
+    "_type": "slug",
+    "current": "relevo-generacional-industria"
+   },
+   "cluster": "conocimiento",
+   "category": "Transferencia de conocimiento",
+   "publishedAt": "2026-12-02",
+   "readTime": "10 min.",
+   "description": "Cómo preparar el relevo generacional en una planta: qué conocimiento se pierde al jubilarse un veterano, cuándo empezar y qué papel tiene la IA.",
+   "cardTitle": "Relevo generacional en la industria",
+   "cardDesc": "Qué se pierde cuando se jubila un veterano, el calendario de un relevo bien hecho y qué puede hacer la inteligencia artificial (y qué no).",
+   "priority": "0.8",
+   "orden": 38,
+   "mostrarFaqs": false,
+   "noindex": false,
+   "body": [
+    {
+     "_key": "fe1981a2bd20",
+     "_type": "destacado",
+     "contenido": [
+      {
+       "_key": "0b9ce4913bae",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "10402573f6dc",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "TL;DR."
+        },
+        {
+         "_key": "6e7b0e8b8c18",
+         "_type": "span",
+         "marks": [],
+         "text": " El relevo generacional en una planta no termina cuando se cubre la vacante: termina cuando el nuevo hace el trabajo sin llamar al veterano. Lo que hay que salvar es el "
+        },
+        {
+         "_key": "cf3c5a94f399",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "conocimiento que no está escrito"
+        },
+        {
+         "_key": "4136e7ecaa0e",
+         "_type": "span",
+         "marks": [],
+         "text": ", y eso solo sale trabajando, así que hay que empezar "
+        },
+        {
+         "_key": "5703b2a0b5cf",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "un año antes"
+        },
+        {
+         "_key": "e1e49f8dd55c",
+         "_type": "span",
+         "marks": [],
+         "text": " de la jubilación, capturarlo en el puesto y no en una entrevista, y aprovechar el tiempo en que los dos coinciden para que el relevista practique y el veterano corrija. La inteligencia artificial acelera la parte de convertir vídeos y documentos en procedimientos; decidir qué es correcto sigue siendo cosa de las personas."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ],
+     "estilo": "highlight-box"
+    },
+    {
+     "_key": "55fa930b9df5",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "6857bba915de",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "En este artículo:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "096245f217f9",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "bfacc7a2c3ab",
+       "_type": "span",
+       "marks": [
+        "e5f92c64b7ee"
+       ],
+       "text": "Qué es el relevo generacional en una planta"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "e5f92c64b7ee",
+       "_type": "link",
+       "href": "#que-es"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "d6b410b7bc73",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "3ec6d8ae16f0",
+       "_type": "span",
+       "marks": [
+        "f42120e3cc9c"
+       ],
+       "text": "Qué se pierde cuando se jubila un veterano"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "f42120e3cc9c",
+       "_type": "link",
+       "href": "#que-se-pierde"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "336025956f3c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "9f15196c21d8",
+       "_type": "span",
+       "marks": [
+        "9f8f54b69c1c"
+       ],
+       "text": "El calendario de un relevo bien hecho"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "9f8f54b69c1c",
+       "_type": "link",
+       "href": "#calendario"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "0521d9233f1f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "daea76e27ec5",
+       "_type": "span",
+       "marks": [
+        "2a621e16ad88"
+       ],
+       "text": "Cómo capturar lo que sabe sin pedirle un manual"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "2a621e16ad88",
+       "_type": "link",
+       "href": "#capturar"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "ca1d413ac5af",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "377d5d0e3c4f",
+       "_type": "span",
+       "marks": [
+        "edb6dd819238"
+       ],
+       "text": "El solape entre el veterano y el relevista"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "edb6dd819238",
+       "_type": "link",
+       "href": "#solape"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "d1eceb4d3bd0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "79564e46527b",
+       "_type": "span",
+       "marks": [
+        "31a4b4a6d5c1"
+       ],
+       "text": "Qué papel tiene la inteligencia artificial"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "31a4b4a6d5c1",
+       "_type": "link",
+       "href": "#ia"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "e11b0cdd971c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "aa6ba495f1eb",
+       "_type": "span",
+       "marks": [
+        "b0d64a0a0a2a"
+       ],
+       "text": "Cómo saber si el relevo está hecho"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "b0d64a0a0a2a",
+       "_type": "link",
+       "href": "#medir"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "f509930b1f2f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "9505e034893e",
+       "_type": "span",
+       "marks": [
+        "abdd6e84ef63"
+       ],
+       "text": "Cómo lo resuelve REELEVO"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "abdd6e84ef63",
+       "_type": "link",
+       "href": "#reelevo"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "6a51b5063859",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "2815e6cf7d3b",
+       "_type": "span",
+       "marks": [
+        "0ba59f06d836"
+       ],
+       "text": "Preguntas frecuentes"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0ba59f06d836",
+       "_type": "link",
+       "href": "#faq"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "fc379b5fa191",
+     "_type": "ancla",
+     "id": "que-es"
+    },
+    {
+     "_key": "e710bf6af37c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0b0ca2358d35",
+       "_type": "span",
+       "marks": [],
+       "text": "Qué es el relevo generacional en una planta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "55b332e87919",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "3ac8db02c02e",
+       "_type": "span",
+       "marks": [],
+       "text": "El relevo generacional es el paso del trabajo de quienes se jubilan a quienes vienen detrás. En una oficina suele resolverse con un traspaso de tareas y unas semanas de acompañamiento. En una planta industrial es más delicado, porque una parte importante de lo que hace bien un operario veterano no está en ningún procedimiento: cómo suena la máquina cuando algo va mal, qué ajuste necesita cuando cambia el lote de material o qué paso del manual no se hace en ese orden."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "d990d6e1ddd3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "d8d03c06ff01",
+       "_type": "span",
+       "marks": [],
+       "text": "Por eso conviene mirarlo como un problema de "
+      },
+      {
+       "_key": "c828d9bc032a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "continuidad operativa"
+      },
+      {
+       "_key": "ce025fb6c2a8",
+       "_type": "span",
+       "marks": [],
+       "text": ", no solo de recursos humanos. La vacante se cubre en semanas. El conocimiento, si no se ha preparado, tarda meses en reconstruirse, y mientras tanto se nota en paradas, rechazos y en un teléfono que suena en casa de alguien que ya está jubilado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "4f448b4fa99d",
+     "_type": "ancla",
+     "id": "que-se-pierde"
+    },
+    {
+     "_key": "81ed0ac4135d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "02dde1d1fd35",
+       "_type": "span",
+       "marks": [],
+       "text": "Qué se pierde cuando se jubila un operario veterano"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "ed2e93082769",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "9cbe3a2c56e8",
+       "_type": "span",
+       "marks": [],
+       "text": "No todo lo que sabe un veterano es igual de difícil de reemplazar. Separarlo ayuda a decidir por dónde empezar:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "cb0334af7a43",
+     "_type": "tabla",
+     "clase": "tabla-comparativa",
+     "cabecera": [
+      "Tipo de conocimiento",
+      "Ejemplo",
+      "Riesgo si se va"
+     ],
+     "filas": [
+      {
+       "_key": "48e2e355ba5a",
+       "_type": "fila",
+       "celdas": [
+        "**Lo que está escrito**",
+        "El procedimiento oficial del cambio de formato",
+        "Bajo: existe, aunque esté desactualizado"
+       ]
+      },
+      {
+       "_key": "28075a165580",
+       "_type": "fila",
+       "celdas": [
+        "**Lo que sabe pero no está escrito**",
+        "El ajuste que hace cuando la chapa viene más dura",
+        "Alto: rechazos y paradas hasta que alguien lo redescubre"
+       ]
+      },
+      {
+       "_key": "c5acce9a4942",
+       "_type": "fila",
+       "celdas": [
+        "**Lo que hace sin darse cuenta**",
+        "Detectar por el ruido que una herramienta está gastada",
+        "Muy alto: nadie sabe que existía hasta que falta"
+       ]
+      },
+      {
+       "_key": "1ce2a38a44fc",
+       "_type": "fila",
+       "celdas": [
+        "**A quién llamar y cuándo**",
+        "Qué proveedor responde a una avería un sábado",
+        "Medio: se recupera, pero cuesta tiempo"
+       ]
+      }
+     ]
+    },
+    {
+     "_key": "5f397f3b259e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "1d6c6ae9a662",
+       "_type": "span",
+       "marks": [],
+       "text": "Las dos filas del medio son lo que se llama "
+      },
+      {
+       "_key": "0e9335286c19",
+       "_type": "span",
+       "marks": [
+        "ad15ca1a85aa"
+       ],
+       "text": "conocimiento tácito"
+      },
+      {
+       "_key": "443ec41819bd",
+       "_type": "span",
+       "marks": [],
+       "text": ", y son el verdadero objetivo de un plan de relevo. Lo escrito ya existe; lo tácito se va con la persona si nadie hace nada."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "ad15ca1a85aa",
+       "_type": "link",
+       "href": "/blog/conocimiento-tacito-taller-industrial/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "636a5b1857d1",
+     "_type": "ancla",
+     "id": "calendario"
+    },
+    {
+     "_key": "bbbd11fde4ef",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "168009af15d1",
+       "_type": "span",
+       "marks": [],
+       "text": "El calendario de un relevo bien hecho"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "df95eb55b32d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "16e9599829df",
+       "_type": "span",
+       "marks": [],
+       "text": "El error más habitual es empezar cuando la jubilación ya tiene fecha cercana. Un relevo industrial necesita tiempo porque el conocimiento tácito no sale en una reunión: aparece mientras se trabaja, y hace falta ver al veterano resolver situaciones distintas. Un calendario razonable:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "fdaf1f125f5e",
+     "_type": "tabla",
+     "clase": "tabla-comparativa",
+     "cabecera": [
+      "Cuándo",
+      "Qué hacer",
+      "Resultado"
+     ],
+     "filas": [
+      {
+       "_key": "9479f4d7e978",
+       "_type": "fila",
+       "celdas": [
+        "**12 meses antes**",
+        "Mapear qué procesos domina solo esa persona y cuáles son críticos",
+        "Lista corta de lo que no se puede perder"
+       ]
+      },
+      {
+       "_key": "b4434826fa3a",
+       "_type": "fila",
+       "celdas": [
+        "**12 a 6 meses**",
+        "Capturar esos procesos en el puesto, con vídeo y preguntas",
+        "Procedimientos con los puntos clave y las excepciones"
+       ]
+      },
+      {
+       "_key": "a3f085ed8be6",
+       "_type": "fila",
+       "celdas": [
+        "**6 a 1 mes**",
+        "Solape: el relevista ejecuta y el veterano corrige",
+        "Procedimientos validados por alguien que no es el experto"
+       ]
+      },
+      {
+       "_key": "208905593b94",
+       "_type": "fila",
+       "celdas": [
+        "**Después**",
+        "Mantener vivo lo documentado con lo que aprende el equipo",
+        "El conocimiento deja de depender de una sola persona"
+       ]
+      }
+     ]
+    },
+    {
+     "_key": "c185e9f01ca2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "4d175bedbd8e",
+       "_type": "span",
+       "marks": [],
+       "text": "Si la fecha ya está cerca, el orden es el mismo, pero hay que priorizar sin piedad: dos o tres procesos críticos bien capturados valen más que un plan completo que no se termina. Cómo detectar a esas personas antes de que haya fecha lo contamos en "
+      },
+      {
+       "_key": "2fccf09a16d7",
+       "_type": "span",
+       "marks": [
+        "249ade62aa8e"
+       ],
+       "text": "cómo prevenir la pérdida de conocimiento"
+      },
+      {
+       "_key": "ea5ea01c6192",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "249ade62aa8e",
+       "_type": "link",
+       "href": "/blog/crisis-perdida-conocimiento-planta-industrial/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "72defcec8872",
+     "_type": "ancla",
+     "id": "capturar"
+    },
+    {
+     "_key": "ddfcadc026ef",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "c3c97c3010da",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo capturar lo que sabe sin pedirle que escriba un manual"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "a29071ebde8e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "6f432384a9e9",
+       "_type": "span",
+       "marks": [],
+       "text": "Pedirle a un operario con treinta años de oficio que escriba un manual casi nunca funciona. No por falta de ganas: quien domina una tarea ya no piensa en los pasos, y al escribirlos se salta justo los que hace sin darse cuenta. Lo que sí funciona:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "42054150ddba",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "f9fc429f7a12",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Grabar la ejecución, no la explicación."
+      },
+      {
+       "_key": "33178e8e6768",
+       "_type": "span",
+       "marks": [],
+       "text": " Mejor un vídeo del experto haciendo el trabajo en la máquina que una entrevista en una sala. Lo explicamos en "
+      },
+      {
+       "_key": "091f3638c529",
+       "_type": "span",
+       "marks": [
+        "2448d044a252"
+       ],
+       "text": "instrucciones de trabajo en vídeo"
+      },
+      {
+       "_key": "818fae0c1631",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "2448d044a252",
+       "_type": "link",
+       "href": "/blog/instrucciones-de-trabajo-en-video/"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "937080245a99",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "f9787ea422ad",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Preguntar por qué, en el puesto."
+      },
+      {
+       "_key": "d3d7b20a3292",
+       "_type": "span",
+       "marks": [],
+       "text": " «¿Cómo sabes que ya está bien?», «¿qué pasa si no lo haces así?», «¿qué error comete la gente nueva?». Las respuestas a estas preguntas son el conocimiento que no está en ningún sitio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "3695afb16716",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "48fbc2e5acdd",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Buscar las excepciones."
+      },
+      {
+       "_key": "24f50ff5016a",
+       "_type": "span",
+       "marks": [],
+       "text": " El procedimiento normal casi cualquiera lo aprende. El valor está en qué hace el veterano cuando algo sale distinto: otro material, una avería, una pieza que no encaja."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "794bbc808a96",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0009c30530ed",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Trocearlo en pasos."
+      },
+      {
+       "_key": "52aa8bafb35c",
+       "_type": "span",
+       "marks": [],
+       "text": " Un vídeo de cuarenta minutos no se consulta. Cada paso con su foto o su fragmento de vídeo, y el punto clave señalado, sí."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "4e13297845db",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0e3e39f74ecc",
+       "_type": "span",
+       "marks": [],
+       "text": "La metodología completa, con las fases y los tiempos, está en "
+      },
+      {
+       "_key": "dbfadb455f96",
+       "_type": "span",
+       "marks": [
+        "98a65f073520"
+       ],
+       "text": "cómo documentar el conocimiento de tus operarios expertos"
+      },
+      {
+       "_key": "301888ef6205",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "98a65f073520",
+       "_type": "link",
+       "href": "/blog/documentar-conocimiento-operarios-expertos/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "6b96406f4392",
+     "_type": "ancla",
+     "id": "solape"
+    },
+    {
+     "_key": "ed5e5a6eead0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "925e603e29de",
+       "_type": "span",
+       "marks": [],
+       "text": "El solape entre el veterano y el relevista"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "580ec9dca089",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "bff9c77fb253",
+       "_type": "span",
+       "marks": [],
+       "text": "El tiempo en que el veterano y su relevista coinciden en la planta es lo más valioso de todo el proceso, y a menudo se desaprovecha con el clásico «ponte dos semanas con él». Para que sirva, conviene darle la vuelta: que el relevista ejecute siguiendo el procedimiento capturado y que el veterano observe y corrija. Cada corrección es un punto clave que faltaba, y se añade al procedimiento."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "afc38664afee",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "38265b30534c",
+       "_type": "span",
+       "marks": [],
+       "text": "Este es el principio del "
+      },
+      {
+       "_key": "1da46eb2373c",
+       "_type": "span",
+       "marks": [
+        "a1115452e86b"
+       ],
+       "text": "TWI, la formación en el puesto"
+      },
+      {
+       "_key": "a82e433e3744",
+       "_type": "span",
+       "marks": [],
+       "text": ": mostrar, dejar hacer y comprobar, con el desglose de pasos y puntos clave delante. Así el veterano deja de ser el manual y pasa a ser quien valida que el manual está bien."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "a1115452e86b",
+       "_type": "link",
+       "href": "/blog/twi-formacion-operarios-en-el-puesto/"
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "e7f7bc08238a",
+     "_type": "destacado",
+     "contenido": [
+      {
+       "_key": "5212e97e0b57",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "2f8bd52043c4",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Jubilación parcial y contrato de relevo."
+        },
+        {
+         "_key": "cda216862bcc",
+         "_type": "span",
+         "marks": [],
+         "text": " En España existe una figura pensada para este solape: el trabajador reduce su jornada al acercarse a la jubilación y la empresa incorpora con un contrato de relevo a quien le sustituirá. Las condiciones las fija la Seguridad Social y han cambiado en los últimos años, así que conviene revisarlas con la asesoría laboral. La figura legal da el tiempo; lo que se transmite en ese tiempo depende de la empresa."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ],
+     "estilo": "highlight-box"
+    },
+    {
+     "_key": "ebed709debc3",
+     "_type": "ancla",
+     "id": "ia"
+    },
+    {
+     "_key": "8f81bea6d950",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "67349fd34aeb",
+       "_type": "span",
+       "marks": [],
+       "text": "Qué papel tiene la inteligencia artificial"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "d991f36e15c6",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "e1aa9fda7d7e",
+       "_type": "span",
+       "marks": [],
+       "text": "La inteligencia artificial no sustituye al experto ni adivina lo que sabe. Lo que hace bien es quitar el trabajo que hacía que estos procedimientos nunca se escribieran: transcribir, ordenar, redactar y dar formato."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bf5dcd16d82a",
+     "_type": "tabla",
+     "clase": "tabla-comparativa",
+     "cabecera": [
+      "La IA puede",
+      "La IA no puede"
+     ],
+     "filas": [
+      {
+       "_key": "71a312ddbb99",
+       "_type": "fila",
+       "celdas": [
+        "Convertir un Word, un PDF o un vídeo del experto en un procedimiento por pasos",
+        "Saber si el procedimiento es correcto"
+       ]
+      },
+      {
+       "_key": "649bb48b6174",
+       "_type": "fila",
+       "celdas": [
+        "Proponer el orden de los pasos y redactarlos de forma clara",
+        "Sacar el truco que el experto no cuenta ni hace delante de la cámara"
+       ]
+      },
+      {
+       "_key": "555c65ed254b",
+       "_type": "fila",
+       "celdas": [
+        "Ahorrar las horas de pasar a limpio que nadie tiene",
+        "Decidir qué conocimiento es crítico para tu planta"
+       ]
+      }
+     ]
+    },
+    {
+     "_key": "98d9892d787c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0695d5140a3e",
+       "_type": "span",
+       "marks": [],
+       "text": "La regla es sencilla: "
+      },
+      {
+       "_key": "76192b276861",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "la IA propone y las personas deciden"
+      },
+      {
+       "_key": "5acd30ff2047",
+       "_type": "span",
+       "marks": [],
+       "text": ". En planta, un error en un procedimiento no es una errata: puede ser una pieza mal hecha o un riesgo para quien la fabrica. Por eso nada de lo que genera la IA debería llegar al puesto sin que alguien de la empresa lo revise y lo apruebe."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "76673e0ed024",
+     "_type": "ancla",
+     "id": "medir"
+    },
+    {
+     "_key": "78f54c97bfc6",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "2c9469fc3779",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo saber si el relevo está hecho"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "88e188e9182f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "4ad209ea8a45",
+       "_type": "span",
+       "marks": [],
+       "text": "El relevo no termina el día de la jubilación. Termina cuando se cumplen estas señales:"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "a81d8cb1955b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "25c60aab2445",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "El relevista hace el trabajo sin llamar al veterano"
+      },
+      {
+       "_key": "560053de1660",
+       "_type": "span",
+       "marks": [],
+       "text": ", incluidas las situaciones raras, no solo la producción normal."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "e76e1a1a186c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "16571a15ce2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Los procedimientos los ha validado alguien que no es el experto."
+      },
+      {
+       "_key": "429111f8454a",
+       "_type": "span",
+       "marks": [],
+       "text": " Si solo los entiende quien los escribió, no sirven."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "c8c8c2b41a22",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "f6d385e06fcb",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Hay al menos dos personas autónomas en cada proceso crítico."
+      },
+      {
+       "_key": "f29d958b1fb9",
+       "_type": "span",
+       "marks": [],
+       "text": " Una "
+      },
+      {
+       "_key": "5d8ce6ba2f72",
+       "_type": "span",
+       "marks": [
+        "cab85fa7a67d"
+       ],
+       "text": "matriz de polivalencia"
+      },
+      {
+       "_key": "8f2b2ed2a7d4",
+       "_type": "span",
+       "marks": [],
+       "text": " con niveles ILUO lo hace visible: si en una columna solo hay una persona en «U» u «O», ahí sigue el riesgo."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "cab85fa7a67d",
+       "_type": "link",
+       "href": "/recursos/matriz-de-polivalencia/"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "2602789cf712",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "5016cf26ff3e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "La calidad y los tiempos se mantienen"
+      },
+      {
+       "_key": "3431f8533062",
+       "_type": "span",
+       "marks": [],
+       "text": " en los meses siguientes a la salida, sin un repunte de rechazos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "70a59316dbed",
+     "_type": "ancla",
+     "id": "reelevo"
+    },
+    {
+     "_key": "ec5bc20dc3bc",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "27ec419f55e6",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo lo resuelve REELEVO"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "c6d2ae9e5277",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "f84687e4cb29",
+       "_type": "span",
+       "marks": [],
+       "text": "REELEVO está pensado para que el conocimiento de una planta deje de depender de quién está ese día, y el relevo generacional es el caso más claro."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "19128f049812",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "336f4dbf1f89",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Captura con ayuda de IA."
+      },
+      {
+       "_key": "b577ea44472d",
+       "_type": "span",
+       "marks": [],
+       "text": " Subes el procedimiento que exista en Word o PDF, o un vídeo del experto trabajando, y la IA propone el proceso troceado en pasos. Queda en revisión hasta que lo apruebas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "be35a461ed5b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "988ec10f25d4",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "En el puesto, con un QR."
+      },
+      {
+       "_key": "b457dc8f6342",
+       "_type": "span",
+       "marks": [],
+       "text": " Cada máquina tiene su QR. El relevista lo escanea y sigue el procedimiento vigente paso a paso, con fotos y vídeo, sin instalar ninguna app."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "14066e67b3ac",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "eb337351b8c2",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Nadie arranca sin haberlo aprendido."
+      },
+      {
+       "_key": "379371643d28",
+       "_type": "span",
+       "marks": [],
+       "text": " La app no deja empezar a producir a quien no ha aceptado la última versión o no ha superado el test obligatorio del proceso."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "925188186483",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "43ee0531161a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Quién sabe hacer qué, con datos."
+      },
+      {
+       "_key": "43a4a40c9afe",
+       "_type": "span",
+       "marks": [],
+       "text": " La "
+      },
+      {
+       "_key": "626b0e4b7170",
+       "_type": "span",
+       "marks": [
+        "2245c80a0470"
+       ],
+       "text": "matriz de competencias"
+      },
+      {
+       "_key": "f1fd2fd6eb44",
+       "_type": "span",
+       "marks": [],
+       "text": " se actualiza con lo que cada persona ejecuta en planta, así que ves qué procesos dependen todavía de una sola persona antes de su jubilación."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "2245c80a0470",
+       "_type": "link",
+       "href": "/gestion-competencias/"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "d1fcf0f0d305",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0e1eed6e2788",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "El conocimiento sigue creciendo."
+      },
+      {
+       "_key": "acfc3f16dfb5",
+       "_type": "span",
+       "marks": [],
+       "text": " Quien está en la máquina puede proponer una mejora desde el QR, y si se aprueba, la nueva versión llega a todos los turnos. Más en "
+      },
+      {
+       "_key": "b17225db987a",
+       "_type": "span",
+       "marks": [
+        "cff23d86c545"
+       ],
+       "text": "transferencia de conocimiento"
+      },
+      {
+       "_key": "14b724cdea4c",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "cff23d86c545",
+       "_type": "link",
+       "href": "/casos-de-uso/transferencia-conocimiento/"
+      }
+     ],
+     "style": "normal",
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_key": "7ca57f865dc2",
+     "_type": "destacado",
+     "contenido": [
+      {
+       "_key": "ccaf7819eb0b",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "79dd1a151591",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Lo que no hace."
+        },
+        {
+         "_key": "7e5a32838bb1",
+         "_type": "span",
+         "marks": [],
+         "text": " REELEVO no decide por ti qué conocimiento es crítico ni sustituye el tiempo de solape entre el veterano y el relevista. Tampoco gestiona la parte laboral del relevo, como la jubilación parcial o los contratos: eso sigue siendo cosa de tu asesoría."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ],
+     "estilo": "highlight-box"
+    },
+    {
+     "_key": "84dca7f9c3ee",
+     "_type": "destacado",
+     "contenido": [
+      {
+       "_key": "04d29a7ed6c3",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "fc4220cad436",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Elige el proceso que solo domina quien se jubila antes y captúralo esta semana."
+        },
+        {
+         "_key": "425c54367250",
+         "_type": "span",
+         "marks": [],
+         "text": " "
+        },
+        {
+         "_key": "610b9011a757",
+         "_type": "span",
+         "marks": [
+          "678f464c0b9f"
+         ],
+         "text": "Registrarme en REELEVO →"
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "678f464c0b9f",
+         "_type": "link",
+         "href": "https://app.gmvsolutions.es/registro",
+         "cta": {
+          "intent": "registro",
+          "label": "Registrarme en REELEVO",
+          "location": "body"
+         }
+        }
+       ],
+       "style": "normal"
+      }
+     ],
+     "estilo": "highlight-box"
+    },
+    {
+     "_key": "e19ef4295537",
+     "_type": "ancla",
+     "id": "faq"
+    },
+    {
+     "_key": "e3ef701d3559",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "08cd634e6d93",
+       "_type": "span",
+       "marks": [],
+       "text": "Preguntas frecuentes"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "35a3dbabbc2e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "ca3f40f50ebf",
+       "_type": "span",
+       "marks": [],
+       "text": "¿Qué es el relevo generacional en la industria?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "9fed65d54053",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "bf466519aefa",
+       "_type": "span",
+       "marks": [],
+       "text": "Es el paso del trabajo, y sobre todo del conocimiento, de los profesionales que se jubilan a quienes les sustituyen. En una planta no basta con cubrir la vacante: el relevo está hecho cuando el nuevo hace el trabajo con la misma calidad sin depender de llamar al veterano, incluidos los ajustes y los trucos que nunca se escribieron."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "1ebab4ea0ac7",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "a49667831cfa",
+       "_type": "span",
+       "marks": [],
+       "text": "¿Con cuánta antelación hay que preparar la jubilación de un operario clave?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "74e118661f09",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "78659b7ca98b",
+       "_type": "span",
+       "marks": [],
+       "text": "Con un año si es posible, y nunca con menos de seis meses. Hace falta tiempo para que el conocimiento salga mientras se trabaja, que es cuando aparece, y para que el relevista practique con el veterano todavía en la planta. Dejarlo para el último mes casi siempre acaba en una despedida con prisas y un manual que nadie usa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bc688248801a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "c97db37b1c98",
+       "_type": "span",
+       "marks": [],
+       "text": "¿Puede la inteligencia artificial capturar el conocimiento de un trabajador que se jubila?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "7ab76d9e6995",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "47db4cd657e3",
+       "_type": "span",
+       "marks": [],
+       "text": "Puede hacer la parte pesada: convertir un vídeo del experto trabajando, o sus documentos en Word o PDF, en un procedimiento ordenado por pasos. Lo que no puede es saber qué es correcto ni sacar por sí sola el truco que el experto no cuenta. Para eso hacen falta preguntas en el puesto y que una persona revise y apruebe el resultado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "e230b4f4700e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "9db12c328cf2",
+       "_type": "span",
+       "marks": [],
+       "text": "¿El contrato de relevo sirve para transmitir el conocimiento?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "dc9738b6ffd7",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "18b4fb096078",
+       "_type": "span",
+       "marks": [],
+       "text": "Da el tiempo, pero no el contenido. La jubilación parcial con contrato de relevo permite que el veterano reduzca su jornada mientras la empresa incorpora a quien le sustituirá, así que los dos coinciden en la planta. Que ese tiempo sirva depende de planificar qué se transmite, documentarlo y comprobar que el relevista lo hace solo. Las condiciones legales conviene revisarlas con la asesoría laboral."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "3a8ef6d5f46d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "41f5b0b96367",
+       "_type": "span",
+       "marks": [],
+       "text": "¿Qué hago si el experto ya se ha jubilado?"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "12044ea873ec",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0e50bf5724d4",
+       "_type": "span",
+       "marks": [],
+       "text": "Reconstruir desde lo que queda: lo que recuerdan quienes trabajaron con él, lo que hay escrito aunque esté disperso y, sobre todo, lo que aparece en los primeros meses de trabajo sin él, que muestran dónde se atasca la gente. No se recupera todo, pero sí lo suficiente para que el puesto funcione sin llamarle."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "feb9a1edd604",
+     "_type": "enlacesRelacionados",
+     "etiqueta": "Relacionado",
+     "enlaces": [
+      {
+       "_key": "873c3261264d",
+       "_type": "enlace",
+       "kicker": "Guía",
+       "titulo": "Conocimiento tácito en el taller",
+       "descripcion": "Qué es y por qué no está en los manuales.",
+       "href": "/blog/conocimiento-tacito-taller-industrial/"
+      },
+      {
+       "_key": "97c186c6cffa",
+       "_type": "enlace",
+       "kicker": "Guía",
+       "titulo": "Cómo prevenir la pérdida de conocimiento",
+       "descripcion": "Las cinco fases para retener el conocimiento crítico.",
+       "href": "/blog/crisis-perdida-conocimiento-planta-industrial/"
+      },
+      {
+       "_key": "9de51476432d",
+       "_type": "enlace",
+       "kicker": "Método",
+       "titulo": "TWI: formar en el puesto",
+       "descripcion": "Cómo aprovechar el solape entre veterano y relevista.",
+       "href": "/blog/twi-formacion-operarios-en-el-puesto/"
+      },
+      {
+       "_key": "172f805f03d4",
+       "_type": "enlace",
+       "kicker": "Caso de uso",
+       "titulo": "Transferencia de conocimiento",
+       "descripcion": "Captura lo que sabe el experto antes de que se vaya.",
+       "href": "/casos-de-uso/transferencia-conocimiento/"
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "_key": "201453c3163b",
+     "_type": "faq",
+     "q": "¿Qué es el relevo generacional en la industria?",
+     "a": "Es el paso del trabajo, y sobre todo del conocimiento, de los profesionales que se jubilan a quienes les sustituyen. En una planta no basta con cubrir la vacante: el relevo está hecho cuando el nuevo hace el trabajo con la misma calidad sin depender de llamar al veterano, incluidos los ajustes y los trucos que nunca se escribieron."
+    },
+    {
+     "_key": "bcca87ad33bd",
+     "_type": "faq",
+     "q": "¿Con cuánta antelación hay que preparar la jubilación de un operario clave?",
+     "a": "Con un año si es posible, y nunca con menos de seis meses. Hace falta tiempo para que el conocimiento salga mientras se trabaja, que es cuando aparece, y para que el relevista practique con el veterano todavía en la planta. Dejarlo para el último mes casi siempre acaba en una despedida con prisas y un manual que nadie usa."
+    },
+    {
+     "_key": "94b480ecab72",
+     "_type": "faq",
+     "q": "¿Puede la inteligencia artificial capturar el conocimiento de un trabajador que se jubila?",
+     "a": "Puede hacer la parte pesada: convertir un vídeo del experto trabajando, o sus documentos en Word o PDF, en un procedimiento ordenado por pasos. Lo que no puede es saber qué es correcto ni sacar por sí sola el truco que el experto no cuenta. Para eso hacen falta preguntas en el puesto y que una persona revise y apruebe el resultado."
+    },
+    {
+     "_key": "7aeae2c505d3",
+     "_type": "faq",
+     "q": "¿El contrato de relevo sirve para transmitir el conocimiento?",
+     "a": "Da el tiempo, pero no el contenido. La jubilación parcial con contrato de relevo permite que el veterano reduzca su jornada mientras la empresa incorpora a quien le sustituirá, así que los dos coinciden en la planta. Que ese tiempo sirva depende de planificar qué se transmite, documentarlo y comprobar que el relevista lo hace solo. Las condiciones legales conviene revisarlas con la asesoría laboral."
+    },
+    {
+     "_key": "47045ed4b6ce",
+     "_type": "faq",
+     "q": "¿Qué hago si el experto ya se ha jubilado?",
+     "a": "Reconstruir desde lo que queda: lo que recuerdan quienes trabajaron con él, lo que hay escrito aunque esté disperso y, sobre todo, lo que aparece en los primeros meses de trabajo sin él, que muestran dónde se atasca la gente. No se recupera todo, pero sí lo suficiente para que el puesto funcione sin llamarle."
+    }
+   ]
+  }
+ ],
+ "cambios": [
+  {
+   "id": "faq-que-gana-rrhh-que-hoy-no-tenga",
+   "path": "a",
+   "from": "Visibilidad de quién está realmente capacitado para qué puesto, en datos y no en la impresión del encargado. Con eso se planifica la formación por donde hay hueco de cobertura, se prepara la sucesión antes de una jubilación y se responde a una baja consultando la matriz en vez de improvisando.",
+   "to": "Visibilidad de quién está realmente capacitado para qué puesto, en datos y no en la impresión del encargado. Con eso se planifica la formación por donde hay hueco de cobertura, se prepara el relevo generacional antes de cada jubilación y se responde a una baja consultando la matriz en vez de improvisando."
+  },
+  {
+   "id": "faq-que-riesgo-reduce-concretamente",
+   "path": "a",
+   "from": "El de depender de dos o tres personas para que la planta funcione. Cuando el conocimiento crítico está solo en la cabeza de quien lleva quince años, una baja, una jubilación o una salida se convierten en un problema de continuidad, no de recursos humanos.",
+   "to": "El de depender de dos o tres personas para que la planta funcione. Cuando el conocimiento crítico está solo en la cabeza de quien lleva quince años, una baja, una jubilación o una salida se convierten en un problema de continuidad, no de recursos humanos. Por eso el relevo generacional conviene prepararlo con meses de margen, no la última semana."
+  }
+ ],
+ "insertar": [
+  {
+   "id": "articulo-conocimiento-tacito-taller-industrial",
+   "rev": "CNSJ5f4UoAa2CdDoq3tPNg",
+   "insertAfter": "body[_key==\"805e154c0336\"]",
+   "items": [
+    {
+     "_key": "867f470002dc",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "6f4dec421333",
+       "_type": "span",
+       "marks": [],
+       "text": "Cuando el riesgo tiene fecha, porque alguien se jubila, conviene tratarlo como un plan de relevo: en "
+      },
+      {
+       "_key": "878d04b6ba79",
+       "_type": "span",
+       "marks": [
+        "83d5aa4307e2"
+       ],
+       "text": "relevo generacional en la industria"
+      },
+      {
+       "_key": "a16a263da833",
+       "_type": "span",
+       "marks": [],
+       "text": " explicamos el calendario, cómo aprovechar el solape con quien le sustituye y qué puede hacer la inteligencia artificial."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "83d5aa4307e2",
+       "_type": "link",
+       "href": "/blog/relevo-generacional-industria/"
+      }
+     ],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "id": "articulo-crisis-perdida-conocimiento-planta-industrial",
+   "rev": "07zc6zFwHok32rvMDZIiIy",
+   "insertAfter": "body[_key==\"32ff061239bb\"]",
+   "items": [
+    {
+     "_key": "22274ace8b28",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "22c129ea6f8e",
+       "_type": "span",
+       "marks": [],
+       "text": "Si ya hay una jubilación con fecha, el calendario del relevo mes a mes está en "
+      },
+      {
+       "_key": "0076440997cd",
+       "_type": "span",
+       "marks": [
+        "052d3e7c11b8"
+       ],
+       "text": "relevo generacional en la industria"
+      },
+      {
+       "_key": "d881d9d8f919",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "052d3e7c11b8",
+       "_type": "link",
+       "href": "/blog/relevo-generacional-industria/"
+      }
+     ],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "id": "articulo-documentar-conocimiento-operarios-expertos",
+   "rev": "wAS3cORj44KZciVjLk2Si1",
+   "insertAfter": "body[_key==\"a671739f0f88\"]",
+   "items": [
+    {
+     "_key": "40a8a515f979",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "bf3485306bb6",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo encajar estas sesiones en un plan de relevo generacional, incluido el tiempo en que el experto y quien le sustituye coinciden en la planta, lo contamos en "
+      },
+      {
+       "_key": "926d206c91a9",
+       "_type": "span",
+       "marks": [
+        "ec5f0ac92cd8"
+       ],
+       "text": "relevo generacional en la industria"
+      },
+      {
+       "_key": "ee53c7acd041",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "ec5f0ac92cd8",
+       "_type": "link",
+       "href": "/blog/relevo-generacional-industria/"
+      }
+     ],
+     "style": "normal"
+    }
+   ]
+  }
+ ]
+}
