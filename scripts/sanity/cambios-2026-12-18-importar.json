@@ -1,0 +1,1825 @@
+{
+  "fecha": "2026-12-18",
+  "descripcion": "Articulo nuevo /blog/convertir-documentos-videos-instrucciones-paso-a-paso/ (cluster sop): convertir Word, PDF y video en instrucciones paso a paso con importacion asistida por IA. Enlaces desde 3 articulos.",
+  "crear": [
+    {
+      "_id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+      "_type": "articulo",
+      "title": "Cómo convertir documentos y vídeos en instrucciones de trabajo paso a paso",
+      "seoTitle": "Convertir documentos y vídeos en instrucciones paso a paso",
+      "slug": {
+        "_type": "slug",
+        "current": "convertir-documentos-videos-instrucciones-paso-a-paso"
+      },
+      "cluster": "sop",
+      "category": "Documentación de procesos",
+      "publishedAt": "2026-12-18",
+      "readTime": "9 min.",
+      "description": "Cómo pasar tus procedimientos en Word, PDF o vídeo a instrucciones paso a paso en el puesto: qué se gana, cómo prepararlos y qué hace la IA.",
+      "cardTitle": "De documentos y vídeos a pasos",
+      "cardDesc": "Por qué un PDF o un vídeo largo no se usan en el puesto, cómo convertirlos en pasos y qué puede hacer la IA (y qué no).",
+      "priority": "0.8",
+      "orden": 39,
+      "mostrarFaqs": false,
+      "noindex": false,
+      "faqs": [
+        {
+          "_key": "6c936a173fe9",
+          "_type": "faq",
+          "q": "¿Se puede convertir un PDF en instrucciones de trabajo paso a paso?",
+          "a": "Sí. Se separa el documento en acciones cortas, una por paso, se añade a cada una cómo se comprueba que está bien hecha y se deja fuera lo que no ayuda a ejecutar, como la portada o el historial de revisiones. Con una herramienta de importación asistida por IA, la máquina propone ese troceado y una persona lo revisa antes de publicarlo."
+        },
+        {
+          "_key": "44ae48b90c34",
+          "_type": "faq",
+          "q": "¿Se puede sacar un procedimiento de un vídeo?",
+          "a": "Sí, si el vídeo enseña una operación concreta y se ve bien lo que hacen las manos. Lo que sale es un borrador de pasos que hay que revisar con quien conoce el proceso: el vídeo muestra qué se hace, pero el criterio, como cuándo parar o qué tolerancia vale, hay que confirmarlo."
+        },
+        {
+          "_key": "97adc0b17d5d",
+          "_type": "faq",
+          "q": "¿La IA puede escribir las instrucciones de trabajo sola?",
+          "a": "No de forma fiable. Ahorra la página en blanco: trocea, ordena y redacta un primer borrador. Pero no sabe qué ajuste hace el veterano cuando la chapa viene más dura ni qué paso de un documento antiguo ya no se hace. Por eso el borrador tiene que validarlo alguien que conozca la máquina."
+        },
+        {
+          "_key": "5ce461998a3b",
+          "_type": "faq",
+          "q": "¿Es mejor tener las instrucciones en vídeo o en texto?",
+          "a": "Lo mejor suele ser la mezcla: pasos escritos para consultar rápido y un clip corto solo en los pasos donde ver el gesto aporta más que leerlo. Un vídeo largo como único formato obliga a buscar el minuto exacto con las manos ocupadas."
+        },
+        {
+          "_key": "2ae70ef5779b",
+          "_type": "faq",
+          "q": "¿Cuánto se tarda en convertir los procedimientos que ya tengo?",
+          "a": "Depende del estado de los documentos, pero el cuello de botella no es copiar el texto sino revisarlo. Con importación asistida, el trabajo pasa de escribir cada instrucción a corregir un borrador, y lo razonable es empezar por los procesos críticos, no por el archivo entero."
+        }
+      ],
+      "body": [
+        {
+          "_key": "b78319f7cd9d",
+          "_type": "destacado",
+          "contenido": [
+            {
+              "_key": "b9709284e231",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4c1a35da79b2",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "TL;DR."
+                },
+                {
+                  "_key": "529b1aa22eba",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " Un PDF de diez páginas o un vídeo de doce minutos no se consultan en el puesto: se consultan los pasos. Convertirlos en "
+                },
+                {
+                  "_key": "c99b30322e87",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "instrucciones paso a paso"
+                },
+                {
+                  "_key": "b04a71cfecd7",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " —una acción por pantalla, con su comprobación y un clip corto solo donde ver ayuda más que leer— es lo que hace que el operario las use. Hoy la "
+                },
+                {
+                  "_key": "3b488f9693e0",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "IA"
+                },
+                {
+                  "_key": "94f953b405e1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " puede hacer el primer troceado a partir de un Word, un PDF o una grabación, pero el borrador tiene que "
+                },
+                {
+                  "_key": "41a1484dea01",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "revisarlo alguien que conozca la máquina"
+                },
+                {
+                  "_key": "7e3ce82967fc",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " antes de llegar al puesto."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "estilo": "highlight-box"
+        },
+        {
+          "_key": "e16d292f0a3e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5835a5f6a46a",
+              "_type": "span",
+              "marks": [],
+              "text": "Casi todas las plantas tienen el conocimiento repartido entre documentos que nadie abre y vídeos que nadie ve enteros. Están los procedimientos de calidad en PDF, el manual del fabricante, el Word que escribió el encargado hace años y, cada vez más, grabaciones con el móvil de cómo lo hace el operario que mejor lo sabe."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "0f05745b4e99",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d37fa500c88b",
+              "_type": "span",
+              "marks": [],
+              "text": "El problema no es que falte información, sino que no tiene forma de usarse mientras se trabaja. Este artículo explica qué se gana al convertir esos documentos y vídeos en pasos, cómo prepararlos para que la conversión salga bien y qué puede hacer la inteligencia artificial en ese proceso, y qué no."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "dca949b15679",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f096ef71a423",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "En este artículo:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6c01d99810b7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5152c9e6ce50",
+              "_type": "span",
+              "marks": [
+                "72dd25f5a673"
+              ],
+              "text": "Por qué un PDF o un vídeo largo no sirven en el puesto"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "72dd25f5a673",
+              "_type": "link",
+              "href": "#por-que"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "88c913a35fed",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8df4634931cf",
+              "_type": "span",
+              "marks": [
+                "188d1f181c0b"
+              ],
+              "text": "Qué ganas al convertirlos en pasos"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "188d1f181c0b",
+              "_type": "link",
+              "href": "#que-ganas"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "f2aa6c651900",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cdd211733ead",
+              "_type": "span",
+              "marks": [
+                "cb068f94b0c8"
+              ],
+              "text": "De documento a pasos: qué preparar antes"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "cb068f94b0c8",
+              "_type": "link",
+              "href": "#documentos"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "35546d056a84",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e99196d95bd3",
+              "_type": "span",
+              "marks": [
+                "f46c063ab735"
+              ],
+              "text": "De vídeo a pasos: cómo grabar para que salga bien"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "f46c063ab735",
+              "_type": "link",
+              "href": "#video"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "73477db34499",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "199a157e67b0",
+              "_type": "span",
+              "marks": [
+                "db81ee12a7a8"
+              ],
+              "text": "Un ejemplo: antes y después"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "db81ee12a7a8",
+              "_type": "link",
+              "href": "#ejemplo"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "cf80326cd9d2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f4a8e980fb5d",
+              "_type": "span",
+              "marks": [
+                "0684d3dd2db0"
+              ],
+              "text": "La revisión: la IA propone, una persona aprueba"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "0684d3dd2db0",
+              "_type": "link",
+              "href": "#revision"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "cb5ee156d6c4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "16462c9c61c5",
+              "_type": "span",
+              "marks": [
+                "f9c0958c1402"
+              ],
+              "text": "Cómo lo resuelve REELEVO"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "f9c0958c1402",
+              "_type": "link",
+              "href": "#reelevo"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "92ad9317a2cb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "de4460b6ac55",
+              "_type": "span",
+              "marks": [
+                "6dd1788f1fa8"
+              ],
+              "text": "Preguntas frecuentes"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "6dd1788f1fa8",
+              "_type": "link",
+              "href": "#faq"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "00dfb7f34f05",
+          "_type": "ancla",
+          "id": "por-que"
+        },
+        {
+          "_key": "ce9e88b997f2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0175156e3898",
+              "_type": "span",
+              "marks": [],
+              "text": "Por qué un PDF o un vídeo largo no sirven en el puesto"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "21c321b63971",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3f1f053884f3",
+              "_type": "span",
+              "marks": [],
+              "text": "Un documento está pensado para leerse de principio a fin en una mesa. El operario, en cambio, necesita una sola cosa en un momento concreto: qué hago ahora y cómo sé que está bien. Con un PDF tiene que buscar la página, encontrar el párrafo y separar la instrucción de las explicaciones, las referencias a normas y las notas de revisión."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "359072f20bdf",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "56e9007f7ab6",
+              "_type": "span",
+              "marks": [],
+              "text": "El vídeo largo tiene el problema contrario: es fácil de entender pero imposible de consultar. Es lineal. Nadie va a buscar el minuto 3:20 con las manos sucias para recordar si la presión era de 6 o de 6,5 bar. Lo explicamos con más detalle en "
+            },
+            {
+              "_key": "e48a3ee67ce8",
+              "_type": "span",
+              "marks": [
+                "53d10cf7f2bd"
+              ],
+              "text": "cómo crear instrucciones de trabajo en vídeo"
+            },
+            {
+              "_key": "7e76880dc56c",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "53d10cf7f2bd",
+              "_type": "link",
+              "href": "/blog/instrucciones-de-trabajo-en-video/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "96d2c46ac96e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a6d97e447f1c",
+              "_type": "span",
+              "marks": [],
+              "text": "Por eso pasa algo muy habitual: la documentación existe, pero en el puesto se trabaja de memoria o preguntando al compañero. Y lo que no se consulta deja de actualizarse, porque nadie nota que está mal."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f44d2fb22a76",
+          "_type": "ancla",
+          "id": "que-ganas"
+        },
+        {
+          "_key": "4ea6effd1579",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "90b229362bfb",
+              "_type": "span",
+              "marks": [],
+              "text": "Qué ganas al convertirlos en pasos"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "21d1e43f6b6b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "32f3ca8673e7",
+              "_type": "span",
+              "marks": [],
+              "text": "Convertir no es cambiar de formato, es cambiar cómo se usa la información. Esta tabla resume la diferencia:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "222c47c2e512",
+          "_type": "tabla",
+          "clase": "tabla-comparativa",
+          "cabecera": [
+            "",
+            "PDF o Word",
+            "Vídeo largo",
+            "Instrucción paso a paso"
+          ],
+          "filas": [
+            {
+              "_key": "1fca1a58b697",
+              "_type": "fila",
+              "celdas": [
+                "**Encontrar lo que necesitas**",
+                "Buscar la página",
+                "Buscar el minuto",
+                "El paso en el que estás"
+              ]
+            },
+            {
+              "_key": "b1aaba95c1ce",
+              "_type": "fila",
+              "celdas": [
+                "**Saber si está bien hecho**",
+                "Suele faltar o estar mezclado",
+                "Se intuye",
+                "Comprobación en cada paso"
+              ]
+            },
+            {
+              "_key": "2521287c1f30",
+              "_type": "fila",
+              "celdas": [
+                "**Ver el gesto difícil**",
+                "Una foto, si la hay",
+                "Sí, pero entre otras cosas",
+                "Clip corto en ese paso"
+              ]
+            },
+            {
+              "_key": "ebb61fa540fb",
+              "_type": "fila",
+              "celdas": [
+                "**Saber que es la versión vigente**",
+                "Depende de la copia",
+                "Depende del archivo",
+                "Una sola versión publicada"
+              ]
+            },
+            {
+              "_key": "f305d53b2376",
+              "_type": "fila",
+              "celdas": [
+                "**Saber quién lo ha seguido**",
+                "No",
+                "No",
+                "Queda registrado"
+              ]
+            },
+            {
+              "_key": "f907cd019c74",
+              "_type": "fila",
+              "celdas": [
+                "**Actualizar un cambio**",
+                "Reeditar y redistribuir",
+                "Regrabar",
+                "Cambiar ese paso"
+              ]
+            }
+          ]
+        },
+        {
+          "_key": "c88413e299db",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "834bfd9b1f4a",
+              "_type": "span",
+              "marks": [],
+              "text": "Hay además un beneficio menos visible: al trocear se descubre lo que falta. Un documento puede decir «ajustar la máquina» durante años sin que nadie lo note. Cuando hay que escribirlo como un paso con su comprobación, aparece la pregunta «¿ajustar a qué valor?», y la respuesta suele estar en la cabeza de una sola persona. Eso es "
+            },
+            {
+              "_key": "d36742215fd4",
+              "_type": "span",
+              "marks": [
+                "fc59f657d7a2"
+              ],
+              "text": "conocimiento tácito"
+            },
+            {
+              "_key": "1210c61205b9",
+              "_type": "span",
+              "marks": [],
+              "text": ", y convertir es una buena ocasión para sacarlo."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "fc59f657d7a2",
+              "_type": "link",
+              "href": "/blog/conocimiento-tacito-taller-industrial/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "8c076a7f8bd0",
+          "_type": "ancla",
+          "id": "documentos"
+        },
+        {
+          "_key": "9243e5757677",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ecdbcf94ee39",
+              "_type": "span",
+              "marks": [],
+              "text": "De documento a pasos: qué preparar antes"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "5a3d4cef16d4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ebc18ada7869",
+              "_type": "span",
+              "marks": [],
+              "text": "Un documento bien preparado se convierte en minutos; uno desordenado produce un borrador que cuesta más corregir que escribir de cero. Antes de convertir:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "06896454ce32",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4766c6e4d222",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Un documento, un proceso."
+            },
+            {
+              "_key": "d0aded96a4f2",
+              "_type": "span",
+              "marks": [],
+              "text": " Si el PDF mezcla el arranque, el cambio de formato y la limpieza, sepáralo. Cada uno será un proceso distinto en el puesto."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "984749c5678e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2d73e7f4acf9",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Comprueba que es la versión que se hace de verdad."
+            },
+            {
+              "_key": "8c9bd5bfc591",
+              "_type": "span",
+              "marks": [],
+              "text": " Pregunta a quien lo ejecuta qué pasos ya no se hacen o se hacen de otra forma. Convertir un documento obsoleto solo digitaliza el error."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "fb3f6a2ad1ad",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ef8628dd8fe8",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Quita lo que no ayuda a ejecutar."
+            },
+            {
+              "_key": "611699b4a21a",
+              "_type": "span",
+              "marks": [],
+              "text": " Portada, índice, historial de revisiones y referencias a normas no son pasos. Pueden quedar como adjunto del proceso."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "a6c4fdea98f3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2af0656621c3",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Marca los valores críticos."
+            },
+            {
+              "_key": "ec3d656b407b",
+              "_type": "span",
+              "marks": [],
+              "text": " Presiones, temperaturas, pares de apriete y tolerancias son lo que más se equivoca al copiar. Tenlos a mano para revisarlos uno a uno."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "508a3d84e937",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bdcdca042b78",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Fíjate en los escaneados."
+            },
+            {
+              "_key": "1ae038865fa7",
+              "_type": "span",
+              "marks": [],
+              "text": " Un PDF que es una foto de papel se lee peor que uno con texto. Si el original es borroso, quizá sea mejor reescribir que convertir."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "10754c816c44",
+          "_type": "ancla",
+          "id": "video"
+        },
+        {
+          "_key": "3603ce76a0c5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "22f0b8514724",
+              "_type": "span",
+              "marks": [],
+              "text": "De vídeo a pasos: cómo grabar para que salga bien"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "e5b26e320cdc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a868031bce06",
+              "_type": "span",
+              "marks": [],
+              "text": "El vídeo es la mejor forma de capturar lo que no está escrito en ningún sitio: se graba al experto haciendo el trabajo de verdad, no explicándolo en una sala. Para que de esa grabación salgan buenos pasos:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5b07e6f03452",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e53d802f4f56",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Una operación por vídeo."
+            },
+            {
+              "_key": "c7501d96c726",
+              "_type": "span",
+              "marks": [],
+              "text": " Mejor tres clips cortos (preparar, ejecutar, comprobar) que una grabación de todo el turno. Cuanto más concreto, mejor se separa en pasos."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "640f63c2dc1d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c7570f8d2183",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Que se vean las manos y la máquina."
+            },
+            {
+              "_key": "3ce74b77f3ba",
+              "_type": "span",
+              "marks": [],
+              "text": " El vídeo es de la operación, no de la persona. Plano cercano, buena luz y el móvil quieto."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "4647292e5f70",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "07a22eb5c4cc",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Que el experto diga lo que hace y por qué."
+            },
+            {
+              "_key": "47a6e7248570",
+              "_type": "span",
+              "marks": [],
+              "text": " Pon a alguien detrás de la cámara con una sola pregunta: «¿por qué así?». La respuesta es justo lo que luego falta en los pasos."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "a92dd27be1ac",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5a7c2f9d7fd7",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Que diga los valores en voz alta."
+            },
+            {
+              "_key": "0d5330373b0a",
+              "_type": "span",
+              "marks": [],
+              "text": " «Ahora pongo 180 grados» se entiende; un dial en pantalla, no siempre."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "bbe6248d1dbc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "dc8cca5e8853",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Graba en el puesto real, en un turno normal."
+            },
+            {
+              "_key": "ffc4fa26afd5",
+              "_type": "span",
+              "marks": [],
+              "text": " No una recreación con la máquina parada y todo ordenado para la ocasión: los atajos y comprobaciones del día a día son lo que interesa."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "f314c16752e1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "02179289333f",
+              "_type": "span",
+              "marks": [],
+              "text": "Después, el vídeo no tiene por qué desaparecer. Lo habitual es quedarse con los pasos escritos y guardar un clip corto solo en los pocos pasos donde ver el gesto aporta más que leerlo."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "39e5c706ea58",
+          "_type": "ancla",
+          "id": "ejemplo"
+        },
+        {
+          "_key": "734621eec9d9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "44176926d1ff",
+              "_type": "span",
+              "marks": [],
+              "text": "Un ejemplo: antes y después"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "77ad2fd3d0a0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7cb4ae8eeaaf",
+              "_type": "span",
+              "marks": [],
+              "text": "Este es un fragmento típico de procedimiento en PDF (un ejemplo, no de un cliente real):"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5c3609a129a2",
+          "_type": "destacado",
+          "contenido": [
+            {
+              "_key": "a7aacb64ebd4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "aacfcd1699ee",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "«Antes de iniciar la producción el operario verificará que la máquina se encuentra en condiciones adecuadas, procediendo al ajuste de los parámetros según la ficha técnica vigente y realizando una pieza de prueba, que deberá ser verificada conforme al plan de control antes de liberar la serie.»"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "estilo": "highlight-box"
+        },
+        {
+          "_key": "18983e9a60a7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "82c409f4d97f",
+              "_type": "span",
+              "marks": [],
+              "text": "Convertido en pasos, con la ayuda del operario que lo hace cada día, queda así:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b09682ca7ef2",
+          "_type": "tabla",
+          "clase": "tabla-comparativa",
+          "cabecera": [
+            "Paso",
+            "Qué hacer",
+            "Cómo sabes que está bien"
+          ],
+          "filas": [
+            {
+              "_key": "709969501753",
+              "_type": "fila",
+              "celdas": [
+                "1",
+                "Revisa que no queden piezas ni restos del lote anterior en el molde",
+                "Molde vacío y limpio"
+              ]
+            },
+            {
+              "_key": "1e6aa7460798",
+              "_type": "fila",
+              "celdas": [
+                "2",
+                "Carga los parámetros de la referencia en la pantalla",
+                "La referencia en pantalla coincide con la orden"
+              ]
+            },
+            {
+              "_key": "e03a14c456f7",
+              "_type": "fila",
+              "celdas": [
+                "3",
+                "Ajusta la presión a 6 bar",
+                "El manómetro marca 6 bar"
+              ]
+            },
+            {
+              "_key": "9b318947916f",
+              "_type": "fila",
+              "celdas": [
+                "4",
+                "Haz una pieza de prueba",
+                "La pieza sale completa, sin rebabas"
+              ]
+            },
+            {
+              "_key": "ff029ac7684e",
+              "_type": "fila",
+              "celdas": [
+                "5",
+                "Mide las cotas A, B y C",
+                "Las tres dentro de tolerancia. Si alguna no, no lances la serie y avisa al encargado"
+              ]
+            }
+          ]
+        },
+        {
+          "_key": "d737406da2fd",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4773c68177e4",
+              "_type": "span",
+              "marks": [],
+              "text": "Fíjate en lo que ha aparecido: el valor de la presión, qué cotas se miden y qué hacer si no salen. Nada de eso estaba en el original. Es el trabajo que la conversión obliga a hacer, y es el que más valor tiene."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "aa6628d0be04",
+          "_type": "ancla",
+          "id": "revision"
+        },
+        {
+          "_key": "5e78008d2212",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "dac78ff27524",
+              "_type": "span",
+              "marks": [],
+              "text": "La revisión: la IA propone, una persona aprueba"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "f3a7ae78b088",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "563764943a83",
+              "_type": "span",
+              "marks": [],
+              "text": "La inteligencia artificial es buena en la parte mecánica de convertir: leer un documento largo, separarlo en acciones, ordenarlas y redactarlas en frases cortas. Con un vídeo, puede proponer los pasos a partir de lo que se ve y de lo que se explica. Eso ahorra la página en blanco, que es donde la mayoría de estos proyectos se paran."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e0f67e5cf86f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3c27e432dff2",
+              "_type": "span",
+              "marks": [],
+              "text": "Lo que la IA no sabe es si el documento sigue siendo verdad. No conoce el ajuste que hace el veterano cuando el material viene distinto ni sabe que el paso 4 se dejó de hacer cuando cambiaron la máquina. Por eso el borrador tiene que revisarlo alguien que conozca el proceso. Antes de aprobarlo, comprueba:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "95776ae62407",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "120545c54520",
+              "_type": "span",
+              "marks": [],
+              "text": "Que "
+            },
+            {
+              "_key": "eb7193b2dd6f",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "cada paso es una sola acción"
+            },
+            {
+              "_key": "26ff8cc8a8f2",
+              "_type": "span",
+              "marks": [],
+              "text": " y se puede hacer sin leer el siguiente."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_key": "c7686e82ec52",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d86ed7dc48bf",
+              "_type": "span",
+              "marks": [],
+              "text": "Que "
+            },
+            {
+              "_key": "6f4d8c8c544d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "los valores son correctos"
+            },
+            {
+              "_key": "36616639ba5c",
+              "_type": "span",
+              "marks": [],
+              "text": ": presiones, temperaturas, cotas y tiempos, uno a uno contra la ficha técnica o el experto."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_key": "0ffba3191599",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "044679744c86",
+              "_type": "span",
+              "marks": [],
+              "text": "Que "
+            },
+            {
+              "_key": "82bd05b08610",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "cada paso tiene su comprobación"
+            },
+            {
+              "_key": "ba44989d8d5f",
+              "_type": "span",
+              "marks": [],
+              "text": " o queda claro cómo se sabe que está bien."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_key": "3627066333cd",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "40f909f7a0a5",
+              "_type": "span",
+              "marks": [],
+              "text": "Que "
+            },
+            {
+              "_key": "b422d47c4a77",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "no falta nada"
+            },
+            {
+              "_key": "ab3ab85ac31c",
+              "_type": "span",
+              "marks": [],
+              "text": " que el experto hace y el documento o el vídeo no recogían."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_key": "bcaf36a71c2c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2f084dc0a300",
+              "_type": "span",
+              "marks": [],
+              "text": "Que "
+            },
+            {
+              "_key": "a0f746aa1872",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "lo ha probado alguien con menos experiencia"
+            },
+            {
+              "_key": "5c0192472bf4",
+              "_type": "span",
+              "marks": [],
+              "text": ". Si se atasca, el paso no está bien explicado."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "number",
+          "level": 1
+        },
+        {
+          "_key": "67937281b091",
+          "_type": "ancla",
+          "id": "reelevo"
+        },
+        {
+          "_key": "f010c963d208",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e507e4730f04",
+              "_type": "span",
+              "marks": [],
+              "text": "Cómo lo resuelve REELEVO"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "577d92f9c330",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "634f64fa53da",
+              "_type": "span",
+              "marks": [],
+              "text": "En REELEVO no hace falta copiar y pegar. Desde la "
+            },
+            {
+              "_key": "753590fde242",
+              "_type": "span",
+              "marks": [
+                "3aae6bef2370"
+              ],
+              "text": "importación de procesos"
+            },
+            {
+              "_key": "593f9802770d",
+              "_type": "span",
+              "marks": [],
+              "text": " subes el documento y la plataforma propone el proceso dividido en pasos:"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "3aae6bef2370",
+              "_type": "link",
+              "href": "/documentacion-procesos/#importar"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "05a24dd94a49",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "09ef0c4b1f14",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Word y PDF."
+            },
+            {
+              "_key": "17f8b4b375ad",
+              "_type": "span",
+              "marks": [],
+              "text": " Subes el documento, de hasta 10 MB, y la IA lo propone troceado en hasta 20 pasos, en su idioma original."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "2467b4672dfd",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "17f23507ac23",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Vídeo."
+            },
+            {
+              "_key": "ea2773724289",
+              "_type": "span",
+              "marks": [],
+              "text": " En los "
+            },
+            {
+              "_key": "d761029289cd",
+              "_type": "span",
+              "marks": [
+                "287df97667eb"
+              ],
+              "text": "planes con vídeo"
+            },
+            {
+              "_key": "9f24d3a8b4d2",
+              "_type": "span",
+              "marks": [],
+              "text": ", subes un fragmento de hasta 25 MB y la plataforma toma fotogramas y lo que explica el experto para proponer los pasos. La grabación se hace fuera, con el móvil: REELEVO no graba ni edita vídeo."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "287df97667eb",
+              "_type": "link",
+              "href": "/precios/"
+            }
+          ],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "fb72a726f6e7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "41f0aa4b2472",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Siempre revisado."
+            },
+            {
+              "_key": "0c00b2ae915c",
+              "_type": "span",
+              "marks": [],
+              "text": " Lo importado queda pendiente de revisión. Nada llega al puesto sin que una persona lo valide y lo apruebe."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal",
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_key": "8ac2f4067719",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8ae86d32ba53",
+              "_type": "span",
+              "marks": [],
+              "text": "Una vez aprobado, es un proceso como cualquier otro: cada paso admite texto, imágenes, adjuntos y, en los planes con vídeo, el clip de ese paso. El operario lo abre escaneando el "
+            },
+            {
+              "_key": "3d700457f4a3",
+              "_type": "span",
+              "marks": [
+                "300cc75656a4"
+              ],
+              "text": "código QR de la máquina"
+            },
+            {
+              "_key": "1b505f99b0df",
+              "_type": "span",
+              "marks": [],
+              "text": ", queda registro de quién lo ha ejecutado y, cuando sale una versión nueva, los operarios certificados confirman que la han leído."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "300cc75656a4",
+              "_type": "link",
+              "href": "/blog/qr-instrucciones-de-trabajo/"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "3645cb3259d9",
+          "_type": "destacado",
+          "contenido": [
+            {
+              "_key": "57fc3f2456af",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6df6fac520d5",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Lo que no hace."
+                },
+                {
+                  "_key": "4a9a8e293fde",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " REELEVO no documenta tu planta solo. La importación ahorra la página en blanco, pero el criterio lo sigue poniendo quien conoce la máquina, y un documento desactualizado seguirá estándolo hasta que alguien lo revise."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "estilo": "highlight-box"
+        },
+        {
+          "_key": "b42da291dd76",
+          "_type": "destacado",
+          "contenido": [
+            {
+              "_key": "8b6a95eabf2a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "41e00202c752",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Elige el procedimiento que más se consulta y conviértelo esta semana."
+                },
+                {
+                  "_key": "c9efaea27c07",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " "
+                },
+                {
+                  "_key": "bb312dabeabb",
+                  "_type": "span",
+                  "marks": [
+                    "39910b9677f9"
+                  ],
+                  "text": "Registrarme en REELEVO →"
+                }
+              ],
+              "markDefs": [
+                {
+                  "_key": "39910b9677f9",
+                  "_type": "link",
+                  "href": "https://app.gmvsolutions.es/registro",
+                  "cta": {
+                    "intent": "registro",
+                    "label": "Registrarme en REELEVO",
+                    "location": "body"
+                  }
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "estilo": "highlight-box"
+        },
+        {
+          "_key": "19148e353936",
+          "_type": "ancla",
+          "id": "faq"
+        },
+        {
+          "_key": "73440779ce79",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4084fdd41391",
+              "_type": "span",
+              "marks": [],
+              "text": "Preguntas frecuentes"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "6c6c60758bd7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c4864ce2d231",
+              "_type": "span",
+              "marks": [],
+              "text": "¿Se puede convertir un PDF en instrucciones de trabajo paso a paso?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "597704c812f3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6f098299e2b1",
+              "_type": "span",
+              "marks": [],
+              "text": "Sí. Se separa el documento en acciones cortas, una por paso, se añade a cada una cómo se comprueba que está bien hecha y se deja fuera lo que no ayuda a ejecutar, como la portada o el historial de revisiones. Con una herramienta de importación asistida por IA, la máquina propone ese troceado y una persona lo revisa antes de publicarlo."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "2c445b6171de",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2f40f85ecb79",
+              "_type": "span",
+              "marks": [],
+              "text": "¿Se puede sacar un procedimiento de un vídeo?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "e682a08e878d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "aa4f4b7d1765",
+              "_type": "span",
+              "marks": [],
+              "text": "Sí, si el vídeo enseña una operación concreta y se ve bien lo que hacen las manos. Lo que sale es un borrador de pasos que hay que revisar con quien conoce el proceso: el vídeo muestra qué se hace, pero el criterio, como cuándo parar o qué tolerancia vale, hay que confirmarlo."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "545446fdf41c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "57882a5bd76e",
+              "_type": "span",
+              "marks": [],
+              "text": "¿La IA puede escribir las instrucciones de trabajo sola?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "91db022c8304",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b3512cba6ada",
+              "_type": "span",
+              "marks": [],
+              "text": "No de forma fiable. Ahorra la página en blanco: trocea, ordena y redacta un primer borrador. Pero no sabe qué ajuste hace el veterano cuando la chapa viene más dura ni qué paso de un documento antiguo ya no se hace. Por eso el borrador tiene que validarlo alguien que conozca la máquina."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ba5ca3cf7e16",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "659788ebef5a",
+              "_type": "span",
+              "marks": [],
+              "text": "¿Es mejor tener las instrucciones en vídeo o en texto?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "0cd07274b24e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d0567a22e9e0",
+              "_type": "span",
+              "marks": [],
+              "text": "Lo mejor suele ser la mezcla: pasos escritos para consultar rápido y un clip corto solo en los pasos donde ver el gesto aporta más que leerlo. Un vídeo largo como único formato obliga a buscar el minuto exacto con las manos ocupadas."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a5b04ff990c9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1ca67aebd7a4",
+              "_type": "span",
+              "marks": [],
+              "text": "¿Cuánto se tarda en convertir los procedimientos que ya tengo?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "b1ce6dacbce7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b664a2b6156f",
+              "_type": "span",
+              "marks": [],
+              "text": "Depende del estado de los documentos, pero el cuello de botella no es copiar el texto sino revisarlo. Con importación asistida, el trabajo pasa de escribir cada instrucción a corregir un borrador, y lo razonable es empezar por los procesos críticos, no por el archivo entero."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "11628e9713c0",
+          "_type": "enlacesRelacionados",
+          "etiqueta": "Relacionado",
+          "enlaces": [
+            {
+              "_key": "fd0cc2088cd1",
+              "_type": "enlace",
+              "kicker": "Guía",
+              "titulo": "Cómo digitalizar las instrucciones de trabajo",
+              "descripcion": "El método completo, del piloto a toda la planta.",
+              "href": "/blog/como-digitalizar-instrucciones-de-trabajo/"
+            },
+            {
+              "_key": "e25b362bb0a8",
+              "_type": "enlace",
+              "kicker": "Guía",
+              "titulo": "Instrucciones de trabajo en vídeo",
+              "descripcion": "Cuánto deben durar y cómo grabarlas en planta.",
+              "href": "/blog/instrucciones-de-trabajo-en-video/"
+            },
+            {
+              "_key": "acab2ae04533",
+              "_type": "enlace",
+              "kicker": "Guía",
+              "titulo": "Conocimiento tácito en el taller",
+              "descripcion": "Lo que no está en los manuales y cómo sacarlo.",
+              "href": "/blog/conocimiento-tacito-taller-industrial/"
+            },
+            {
+              "_key": "5c79a760093e",
+              "_type": "enlace",
+              "kicker": "Producto",
+              "titulo": "Importación con IA",
+              "descripcion": "De Word, PDF o vídeo a un proceso por pasos.",
+              "href": "/documentacion-procesos/#importar"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cambios": [],
+  "insertar": [
+    {
+      "id": "articulo-instrucciones-de-trabajo-en-video",
+      "rev": "op79fflKKnOcSGwgy1HoXK",
+      "insertAfter": "body[_key==\"1b7de0463fdc\"]",
+      "items": [
+        {
+          "_key": "5aee10f647ed",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a5ceea4e66dd",
+              "_type": "span",
+              "marks": [],
+              "text": "Y si ya tienes grabado un proceso entero, no hace falta trocearlo a mano: en "
+            },
+            {
+              "_key": "56ea64039738",
+              "_type": "span",
+              "marks": [
+                "a897287ac16f"
+              ],
+              "text": "cómo convertir documentos y vídeos en instrucciones paso a paso"
+            },
+            {
+              "_key": "54e370cf70c0",
+              "_type": "span",
+              "marks": [],
+              "text": " explicamos cómo grabar para que de la grabación salgan buenos pasos y qué hace la IA con ella."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "a897287ac16f",
+              "_type": "link",
+              "href": "/blog/convertir-documentos-videos-instrucciones-paso-a-paso/"
+            }
+          ],
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "articulo-como-digitalizar-instrucciones-de-trabajo",
+      "rev": "CNSJ5f4UoAa2CdDoq3tP9w",
+      "insertAfter": "body[_key==\"3f78ac6e262c\"]",
+      "items": [
+        {
+          "_key": "1bb55d0414b5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bdde3ebd757d",
+              "_type": "span",
+              "marks": [],
+              "text": "Qué preparar antes de importar un documento o un vídeo, y cómo revisar el borrador que propone la IA, lo detallamos en "
+            },
+            {
+              "_key": "d95565d04189",
+              "_type": "span",
+              "marks": [
+                "5d2e69f90f38"
+              ],
+              "text": "convertir documentos y vídeos en pasos"
+            },
+            {
+              "_key": "de46ddd0db2b",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "5d2e69f90f38",
+              "_type": "link",
+              "href": "/blog/convertir-documentos-videos-instrucciones-paso-a-paso/"
+            }
+          ],
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "articulo-digitalizar-conocimiento-planta-industrial",
+      "rev": "op79fflKKnOcSGwgy1HoXK",
+      "insertAfter": "body[_key==\"f53b1a581b09\"]",
+      "items": [
+        {
+          "_key": "46d7cfaef48b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "84095625fd93",
+              "_type": "span",
+              "marks": [],
+              "text": "Cómo hacerlo bien, con un ejemplo de antes y después, está en "
+            },
+            {
+              "_key": "1390cd92f36b",
+              "_type": "span",
+              "marks": [
+                "2b35b50c8cb2"
+              ],
+              "text": "cómo convertir documentos y vídeos en instrucciones paso a paso"
+            },
+            {
+              "_key": "682ec51dfdae",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "2b35b50c8cb2",
+              "_type": "link",
+              "href": "/blog/convertir-documentos-videos-instrucciones-paso-a-paso/"
+            }
+          ],
+          "style": "normal"
+        }
+      ]
+    }
+  ]
+}
