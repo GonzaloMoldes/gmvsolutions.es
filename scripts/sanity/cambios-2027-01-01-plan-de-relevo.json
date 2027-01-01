@@ -1,0 +1,141 @@
+{
+ "fecha": "2027-01-01",
+ "descripcion": "Plan de relevo (portada y pie) y retirada de la conversion con IA, que esta apagada en la app (D-86), de una FAQ y tres articulos. SSO: se configura con el equipo. Aplicar DESPUES de publicar en main; despues, ejecutar sembrar-paginas-sanity.mjs para crear la pagina plan-de-relevo en el panel.",
+ "crear": [],
+ "cambios": [
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"577d92f9c330\"].children[_key==\"634f64fa53da\"].text",
+   "from": "En REELEVO no hace falta copiar y pegar. Desde la ",
+   "to": "En REELEVO no hace falta escribir un manual. Cada proceso se monta con "
+  },
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"577d92f9c330\"].children[_key==\"753590fde242\"].text",
+   "from": "importación de procesos",
+   "to": "instrucciones por pasos"
+  },
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"577d92f9c330\"].children[_key==\"593f9802770d\"].text",
+   "from": " subes el documento y la plataforma propone el proceso dividido en pasos:",
+   "to": ", y quien sabe hacerlo puede grabarlas desde su móvil:"
+  },
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"05a24dd94a49\"].children[_key==\"17f8b4b375ad\"].text",
+   "from": " Subes el documento, de hasta 10 MB, y la IA lo propone troceado en hasta 20 pasos, en su idioma original.",
+   "to": " Lo que ya tienes escrito se pasa a pasos cortos en el editor, con una foto donde hace falta. Empieza por los procesos críticos, no por el archivo entero."
+  },
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"2467b4672dfd\"].children[_key==\"9f24d3a8b4d2\"].text",
+   "from": ", subes un fragmento de hasta 25 MB y la plataforma toma fotogramas y lo que explica el experto para proponer los pasos. La grabación se hace fuera, con el móvil: REELEVO no graba ni edita vídeo.",
+   "to": ", el experto graba con el móvil cada paso, o el trabajo entero, y marca dónde empieza y acaba cada uno."
+  },
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"fb72a726f6e7\"].children[_key==\"0c00b2ae915c\"].text",
+   "from": " Lo importado queda pendiente de revisión. Nada llega al puesto sin que una persona lo valide y lo apruebe.",
+   "to": " Lo grabado queda pendiente de revisión. Nada llega al puesto sin que una persona lo valide y lo apruebe."
+  },
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"11628e9713c0\"].enlaces[_key==\"5c79a760093e\"].titulo",
+   "from": "Importación con IA",
+   "to": "Instrucciones de trabajo por pasos"
+  },
+  {
+   "id": "articulo-convertir-documentos-videos-instrucciones-paso-a-paso",
+   "path": "body[_key==\"11628e9713c0\"].enlaces[_key==\"5c79a760093e\"].descripcion",
+   "from": "De Word, PDF o vídeo a un proceso por pasos.",
+   "to": "De lo que sabe el experto a un proceso por pasos."
+  },
+  {
+   "id": "articulo-digitalizar-conocimiento-planta-industrial",
+   "path": "body[_key==\"f53b1a581b09\"].children[_key==\"00c127eeadac\"].text",
+   "from": " Si ya tienes procedimientos en Word, PDF o vídeo, hay importación asistida por IA para convertirlos en procesos por pasos en lugar de empezar de cero.",
+   "to": " No hace falta escribirlo todo: quien sabe hacer el trabajo graba los pasos con su móvil y se revisan antes de llegar al puesto."
+  },
+  {
+   "id": "articulo-relevo-generacional-industria",
+   "path": "body[_key==\"19128f049812\"].children[_key==\"336f4dbf1f89\"].text",
+   "from": "Captura con ayuda de IA.",
+   "to": "Lo graba quien lo sabe."
+  },
+  {
+   "id": "articulo-relevo-generacional-industria",
+   "path": "body[_key==\"19128f049812\"].children[_key==\"b577ea44472d\"].text",
+   "from": " Subes el procedimiento que exista en Word o PDF, o un vídeo del experto trabajando, y la IA propone el proceso troceado en pasos. Queda en revisión hasta que lo apruebas.",
+   "to": " El experto graba los pasos con el móvil mientras trabaja. Queda en revisión hasta que lo apruebas."
+  },
+  {
+   "id": "faq-hay-que-teclear-todos-los-procedimientos-desde",
+   "path": "a",
+   "from": "No. Puedes subir los que ya tengas en Word o PDF y la IA propone el proceso troceado en pasos, en el idioma original del documento. Para lo que nunca se escribió, puedes grabar en vídeo al operario haciéndolo y se proponen los pasos a partir de lo que se ve. En los dos casos el resultado queda pendiente de revisión: tú lo corriges y lo apruebas antes de que llegue al puesto.",
+   "to": "No. Empieza por dos o tres procesos críticos y crece desde ahí. Lo que ya tienes escrito se pasa a pasos cortos en el editor. Lo que nunca se escribió lo graba con el móvil quien sabe hacerlo, paso a paso o entero, marcando dónde empieza y acaba cada paso. Lo grabado queda pendiente de revisión: tú lo apruebas antes de que llegue al puesto."
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"1748aaf08d32\"].caracteristicas[_key==\"4fc1c1c2831e\"].texto",
+   "from": "SSO / SAML",
+   "to": "SSO / SAML, a configurar con nuestro equipo"
+  },
+  {
+   "id": "home",
+   "path": "relevo",
+   "from": null,
+   "to": {
+    "antetitulo": "Plan de relevo",
+    "titulo": "Cuando alguien se va, lo que sabe se queda",
+    "texto": "Es para lo que está hecho REELEVO: guardar lo que sabe tu gente y **pasárselo al siguiente sin perder dinero ni tiempo**.",
+    "pasos": [
+     {
+      "_key": "relevo1",
+      "_type": "pasoRelevo",
+      "titulo": "Ves quién no puede faltar",
+      "texto": "Qué procesos se quedarían sin nadie si falta una persona, con nombre."
+     },
+     {
+      "_key": "relevo2",
+      "_type": "pasoRelevo",
+      "titulo": "Eliges quién aprende",
+      "texto": "Cada proceso con su aprendiz y los días que quedan."
+     },
+     {
+      "_key": "relevo3",
+      "_type": "pasoRelevo",
+      "titulo": "Se graba en el puesto",
+      "texto": "Quien sabe lo graba con el móvil mientras trabaja. Tú lo revisas."
+     },
+     {
+      "_key": "relevo4",
+      "_type": "pasoRelevo",
+      "titulo": "Se demuestra haciéndolo",
+      "texto": "El traspaso se cierra cuando el siguiente lo hace solo."
+     }
+    ],
+    "enlace": {
+     "texto": "Ver el plan de relevo",
+     "url": "/plan-de-relevo/"
+    },
+    "captura": "Plan de relevo · datos de ejemplo"
+   }
+  }
+ ],
+ "insertar": [
+  {
+   "id": "ajustes",
+   "rev": "07zc6zFwHok32rvMDZIfDU",
+   "insertAfter": "columnasPie[_key==\"c95ef536894b\"].enlaces[_key==\"f1933b3edb3f\"]",
+   "items": [
+    {
+     "_key": "planrelevo01",
+     "_type": "enlacePie",
+     "texto": "Plan de relevo",
+     "url": "/plan-de-relevo/"
+    }
+   ]
+  }
+ ]
+}

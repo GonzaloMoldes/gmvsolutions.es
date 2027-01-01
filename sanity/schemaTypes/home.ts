@@ -18,6 +18,7 @@ export const home = defineType({
     { name: 'seo', title: 'SEO' },
     { name: 'hero', title: 'Portada', default: true },
     { name: 'escenas', title: '§01 Escenas' },
+    { name: 'relevo', title: 'Plan de relevo' },
     { name: 'datos', title: '§02 Cifras' },
     { name: 'recorrido', title: '§03 Recorrido' },
     { name: 'roles', title: '§04 Para quién' },
@@ -92,6 +93,27 @@ export const home = defineType({
           preview: { select: { title: 'titulo', subtitle: 'etiqueta' } },
         })],
       }),
+    ]),
+
+    seccion('relevo', 'Plan de relevo', [
+      ...cabeceraSeccion,
+      defineField({ name: 'texto', title: 'Texto', type: 'text', rows: 3, description: AYUDA_NEGRITA }),
+      defineField({
+        name: 'pasos',
+        title: 'Pasos',
+        type: 'array',
+        of: [defineArrayMember({
+          type: 'object',
+          name: 'pasoRelevo',
+          fields: [
+            defineField({ name: 'titulo', title: 'Título', type: 'string', validation: (r) => r.required() }),
+            defineField({ name: 'texto', title: 'Texto', type: 'text', rows: 2 }),
+          ],
+          preview: { select: { title: 'titulo', subtitle: 'texto' } },
+        })],
+      }),
+      enlace('enlace', 'Botón'),
+      defineField({ name: 'captura', title: 'Pie de la captura', type: 'string' }),
     ]),
 
     seccion('datos', '§02 Cifras', [

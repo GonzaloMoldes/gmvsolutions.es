@@ -101,10 +101,10 @@ const schema = [pageSchema, faqPageSchema(faqs)];
   <div class="divider"></div>
 
   <!-- PRUEBA / LA OBJECIÓN -->
-  <!-- Datos verificados en reelevo-app: /api/empresa/import/start (PDF y DOCX,
-       10 MB, Claude Sonnet) y /api/empresa/procesos/video-to-steps (hasta 15
-       frames extraidos en el navegador con FFmpeg WASM, Claude vision). El job
-       queda en estado needs_review: no se publica nada sin aprobar. -->
+  <!-- La conversion con IA (Word, PDF, fotos, video) existe en la app pero esta
+       APAGADA (D-86 y D-87 del documento maestro): no anunciarla hasta que se
+       encienda. Lo de aqui es lo que funciona hoy: editor por pasos y «Grabar
+       los pasos» desde el movil (M-120), con revision antes de publicar. -->
   <section class="section" id="importar">
     <div class="section-inner">
       <div class="fade-up">
@@ -120,7 +120,7 @@ const schema = [pageSchema, faqPageSchema(faqs)];
           <div class="import-tag">Word y PDF</div>
           <h3 class="import-title">Lo que ya tienes escrito</h3>
           <p class="import-desc">
-            Sueltas el documento —hasta 10 MB— y la IA lo propone troceado en hasta 20 pasos, en su idioma original.
+            Lo pasas a pasos cortos en el editor, con una foto donde hace falta. Empieza por los procesos críticos, no por el archivo entero.
           </p>
         </article>
 
@@ -128,13 +128,13 @@ const schema = [pageSchema, faqPageSchema(faqs)];
           <div class="import-tag">Vídeo</div>
           <h3 class="import-title">Lo que solo está en la cabeza de alguien</h3>
           <p class="import-desc">
-            Grabas al operario haciéndolo y los pasos se proponen a partir de lo que se ve.
+            Lo graba con el móvil mientras trabaja: paso a paso, o entero, marcando dónde empieza y acaba cada uno.
           </p>
         </article>
 
         <article class="import-card">
           <div class="import-tag">Siempre revisado</div>
-          <h3 class="import-title">La IA propone, tú apruebas</h3>
+          <h3 class="import-title">Se graba en planta, tú apruebas</h3>
           <p class="import-desc">
             Queda <strong>pendiente de revisión</strong>: nada llega al puesto sin que una persona lo valide.
           </p>

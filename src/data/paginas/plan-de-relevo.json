@@ -1,0 +1,78 @@
+{
+  "seo": {
+    "title": "Plan de relevo: que lo que sabe tu gente se quede | REELEVO",
+    "description": "Plan de relevo para pyme industrial: qué procesos se pierden si alguien se va, quién aprende cada uno y cuánto falta, comprobado en planta."
+  },
+  "hero": {
+    "antetitulo": "Plan de relevo",
+    "titulo": "Alguien se va.",
+    "tituloDestacado": "Lo que sabe, se queda.",
+    "texto": "Una jubilación, un cambio de puesto o una baja avisada. REELEVO te dice qué procesos solo domina esa persona, quién va a aprender cada uno y cuánto falta, para que el siguiente llegue al puesto sabiendo y no aprendiendo a base de paradas.",
+    "botones": [
+      {
+        "texto": "Registrarme en REELEVO",
+        "url": "https://app.gmvsolutions.es/registro"
+      },
+      {
+        "texto": "Ver el demo →",
+        "url": "/video-demo/"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      {
+        "id": "faq-que-es-un-plan-de-relevo",
+        "q": "¿Qué es un plan de relevo?",
+        "a": "Es el plan para pasar lo que sabe una persona a otra antes de que deje su puesto. En REELEVO recoge qué procesos domina, cuáles se quedarían sin nadie, quién aprende cada uno y en qué punto va. Sirve igual para una jubilación, un cambio interno o una salida avisada."
+      },
+      {
+        "id": "faq-relevo-cuando-esta-hecho",
+        "q": "¿Cómo sé que un proceso está traspasado de verdad?",
+        "a": "Porque quien lo aprende lo ha hecho, no porque alguien marque una casilla. Un proceso cuenta como traspasado cuando esa persona tiene su certificado, si el proceso lo exige, y ha terminado las producciones que pidas. Por defecto son tres, y se puede cambiar en cada proceso."
+      },
+      {
+        "id": "faq-relevo-quien-ve-la-fecha",
+        "q": "¿Quién ve que una persona se va a ir?",
+        "a": "Solo quien administra la cuenta. El plan nace como borrador y no avisa a nadie. Para compartirlo hay que confirmar que esa persona ya lo sabe, y en planta se ve el traspaso con su fecha objetivo, nunca la de salida. REELEVO no pide la edad ni el motivo."
+      },
+      {
+        "id": "faq-relevo-sin-documentar",
+        "q": "¿Y si los procesos todavía no están documentados?",
+        "a": "Es lo normal. El plan dice qué pasos no tienen imagen ni vídeo, y quien enseña puede grabarlos desde su móvil mientras trabaja. Lo grabado se revisa antes de llegar al puesto."
+      },
+      {
+        "id": "faq-relevo-cuando-empezar",
+        "q": "¿Con cuánto tiempo hay que empezar?",
+        "a": "Cuanto antes, mejor: lo que marca el ritmo es cuántas veces se hace cada proceso. Un arranque diario se aprende en semanas; un ajuste que se hace dos veces al año hay que engancharlo cuando toca. Si falta algo, REELEVO avisa a 90, 60 y 30 días de la salida."
+      },
+      {
+        "id": "faq-relevo-pago-a-quien-ensena",
+        "q": "¿Se puede premiar a quien enseña?",
+        "a": "Sí. Al completar un traspaso puedes registrar un importe o unos puntos para quien ha enseñado, y queda en el plan. REELEVO lo deja por escrito, pero no hace ningún pago."
+      },
+      {
+        "id": "faq-relevo-en-que-plan",
+        "q": "¿En qué plan está?",
+        "a": "Ver qué procesos dependen de una sola persona está en todos los planes. Crear y seguir planes de relevo, en Pro y Enterprise. Los 60 días de prueba son del plan Pro completo, así que puedes montar el primero sin pagar."
+      }
+    ]
+  },
+  "ctaFinal": {
+    "antetitulo": "Siguiente paso",
+    "titulo": "¿Quién es la persona",
+    "tituloDestacado": "que no puede faltar?",
+    "texto": "Empieza por ella. Mira qué procesos se quedarían sin nadie y elige quién aprende el primero.",
+    "botones": [
+      {
+        "texto": "Registrarme en REELEVO",
+        "url": "https://app.gmvsolutions.es/registro"
+      },
+      {
+        "texto": "Ver instrucciones de trabajo →",
+        "url": "/documentacion-procesos/"
+      }
+    ],
+    "nota": ""
+  }
+}

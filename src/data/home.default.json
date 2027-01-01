@@ -70,6 +70,34 @@
       }
     ]
   },
+  "relevo": {
+    "antetitulo": "Plan de relevo",
+    "titulo": "Cuando alguien se va, lo que sabe se queda",
+    "texto": "Es para lo que está hecho REELEVO: guardar lo que sabe tu gente y **pasárselo al siguiente sin perder dinero ni tiempo**.",
+    "pasos": [
+      {
+        "titulo": "Ves quién no puede faltar",
+        "texto": "Qué procesos se quedarían sin nadie si falta una persona, con nombre."
+      },
+      {
+        "titulo": "Eliges quién aprende",
+        "texto": "Cada proceso con su aprendiz y los días que quedan."
+      },
+      {
+        "titulo": "Se graba en el puesto",
+        "texto": "Quien sabe lo graba con el móvil mientras trabaja. Tú lo revisas."
+      },
+      {
+        "titulo": "Se demuestra haciéndolo",
+        "texto": "El traspaso se cierra cuando el siguiente lo hace solo."
+      }
+    ],
+    "enlace": {
+      "texto": "Ver el plan de relevo",
+      "url": "/plan-de-relevo/"
+    },
+    "captura": "Plan de relevo · datos de ejemplo"
+  },
   "datos": {
     "antetitulo": "§02 · Lo que dicen los números",
     "titulo": "El coste que nadie mide",

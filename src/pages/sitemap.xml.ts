@@ -29,6 +29,7 @@ export async function GET() {
     page('/onboarding-software-pymes/', '0.8', 'monthly'),
     page('/software-gestion-pyme-industrial/', '0.8', 'monthly'),
 
+    page('/plan-de-relevo/', '0.9', 'monthly', '2027-01-01'),
     page('/documentacion-procesos/', '0.85', 'monthly'),
     page('/gestion-competencias/', '0.85', 'monthly'),
     page('/calidad-y-conformidad/', '0.75', 'monthly'),

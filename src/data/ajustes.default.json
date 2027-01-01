@@ -20,6 +20,7 @@
       "titulo": "Procesos y personas",
       "enlaces": [
         { "texto": "Instrucciones de trabajo y gestión documental", "url": "/documentacion-procesos/" },
+        { "texto": "Plan de relevo", "url": "/plan-de-relevo/" },
         { "texto": "Gestión de competencias", "url": "/gestion-competencias/" },
         { "texto": "Kaizen y mejora continua", "url": "/kaizen/" },
         { "texto": "Portal del operario", "url": "/portal-operario/" },

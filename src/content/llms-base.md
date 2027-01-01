@@ -63,6 +63,7 @@ Acciones que un agente puede ofrecer al usuario sobre REELEVO (URLs estables):
 - [FAQs](https://www.gmvsolutions.es/faqs/) — Preguntas frecuentes sobre producto, implantación, precio y soporte
 
 ### Funcionalidades
+- [Plan de relevo](https://www.gmvsolutions.es/plan-de-relevo/) — Qué procesos se quedan sin nadie si una persona se va, quién aprende cada uno y cuánto falta, comprobado con lo que ejecuta en planta
 - [Instrucciones de trabajo y gestión documental](https://www.gmvsolutions.es/documentacion-procesos/) — Instrucciones de trabajo digitales en el puesto y gestión documental de PRL, calidad y SOPs, con versión vigente y acuse de lectura
 - [Control de producción](https://www.gmvsolutions.es/control-produccion/) — Registro por operario y máquina, paradas con causa y KPIs diarios sin papel
 - [Gestión de competencias](https://www.gmvsolutions.es/gestion-competencias/) — Matriz de competencias (skill matrix) que se actualiza con la ejecución real
@@ -75,10 +76,10 @@ Acciones que un agente puede ofrecer al usuario sobre REELEVO (URLs estables):
 - [Obras y trazabilidad](https://www.gmvsolutions.es/obras-trazabilidad/) — Trazabilidad por pieza y avance de obra para fabricación por encargo
 - [Firma digital](https://www.gmvsolutions.es/firma-digital/) — El operario firma al completar y el supervisor al validar, sin papel
 - [Modo offline](https://www.gmvsolutions.es/modo-offline/) — El flujo de ejecución aguanta los cortes de wifi: lo ya abierto sigue disponible y lo registrado se encola y sincroniza al volver la red
-- [API e integraciones](https://www.gmvsolutions.es/api-integraciones/) — API REST v1 y v2, 21 eventos de webhook, Power Automate y conectores con SAP, Holded, Factorial, MachineMetrics, MTConnect y WhatsApp
+- [API e integraciones](https://www.gmvsolutions.es/api-integraciones/) — API REST v1 y v2, 21 eventos de webhook, Power Automate y conectores con Holded, Factorial, MachineMetrics y MTConnect; SAP, como proyecto a medida
 - [Integración Microsoft 365](https://www.gmvsolutions.es/integracion-m365/) — Conexión con Teams y el entorno Microsoft 365
 - [OEE y análisis Lean](https://www.gmvsolutions.es/oee/) — Disponibilidad × rendimiento × calidad por máquina con snapshot diario, más TIMWOODS, VSM (%VA) y takt time
-- [Seguridad y RGPD](https://www.gmvsolutions.es/seguridad/) — Row Level Security en Postgres, 7 roles de empresa, auditoría, SCIM 2.0, SSO y alojamiento en la UE
+- [Seguridad y RGPD](https://www.gmvsolutions.es/seguridad/) — Row Level Security en Postgres, 7 roles de empresa, auditoría, SCIM 2.0 y alojamiento en la UE
 
 ### Para quién
 - [Jefe de producción](https://www.gmvsolutions.es/para-quien/jefe-de-produccion/) — Eliminar paradas por absentismo, SOPs en cada máquina, monitor en tiempo real

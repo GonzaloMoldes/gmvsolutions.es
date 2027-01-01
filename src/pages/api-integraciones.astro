@@ -99,7 +99,7 @@ const schema = [pageSchema, faqPageSchema(faqs)];
   <!-- CONECTORES -->
   <!-- Verificado en reelevo-app: app/empresa/configuracion/integraciones/
        contiene factorial, holded, machinemetrics, microsoft-365, mtconnect y
-       whatsapp. SAP se configura por sus propias rutas
+       whatsapp (solo pruebas, D-19: no anunciarlo). SAP se configura por sus propias rutas
        (app/api/empresa/integraciones/sap-hr y sap-production) con crons
        sap-hr-sync (diario) y sap-production-sync. -->
   <section class="section">
@@ -113,16 +113,12 @@ const schema = [pageSchema, faqPageSchema(faqs)];
         <div class="conn-group">
           <div class="conn-group-title">ERP y producción</div>
           <div class="conn-item">
-            <div class="conn-name">SAP HR</div>
-            <div class="conn-desc">Sincronización diaria de empleados</div>
-          </div>
-          <div class="conn-item">
-            <div class="conn-name">SAP Production</div>
-            <div class="conn-desc">Órdenes de fabricación sincronizadas</div>
-          </div>
-          <div class="conn-item">
             <div class="conn-name">Holded</div>
             <div class="conn-desc">Productos y órdenes bajo demanda</div>
+          </div>
+          <div class="conn-item">
+            <div class="conn-name">SAP</div>
+            <div class="conn-desc">Proyecto a medida: lo montamos contigo, no es un conector listo</div>
           </div>
         </div>
 
@@ -147,14 +143,10 @@ const schema = [pageSchema, faqPageSchema(faqs)];
         </div>
 
         <div class="conn-group">
-          <div class="conn-group-title">Ofimática y mensajería</div>
+          <div class="conn-group-title">Ofimática</div>
           <div class="conn-item">
             <div class="conn-name">Microsoft 365</div>
-            <div class="conn-desc">SSO, Power BI, Power Automate y entregas a Teams</div>
-          </div>
-          <div class="conn-item">
-            <div class="conn-name">WhatsApp</div>
-            <div class="conn-desc">Avisos a operarios y responsables donde ya leen</div>
+            <div class="conn-desc">Power BI, Power Automate y entregas a Teams</div>
           </div>
         </div>
       </div>

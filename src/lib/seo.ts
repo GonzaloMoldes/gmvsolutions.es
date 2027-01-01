@@ -143,6 +143,7 @@ const SEGMENT_LABELS: Record<string, string> = {
   faqs: 'FAQs',
   'onboarding-software-pymes': 'Onboarding software para pymes',
   'documentacion-procesos': 'Instrucciones de trabajo',
+  'plan-de-relevo': 'Plan de relevo',
   'gestion-competencias': 'Gestión de competencias',
   'calidad-y-conformidad': 'Calidad y conformidad',
   'cobertura-turnos': 'Cobertura de turnos',

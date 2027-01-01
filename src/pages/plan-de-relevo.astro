@@ -1,0 +1,217 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FaqSection from '../components/FaqSection.astro';
+import Screenshot from '../components/Screenshot.astro';
+import Ilustracion from '../components/Ilustracion.astro';
+import { softwareApplicationSchema, faqPageSchema, type FaqItem } from '../lib/seo';
+import { getPagina, conNegritas, conSaltos, sinMarcas } from '../lib/contenido';
+
+// Textos editables desde Sanity (Páginas de funcionalidad). Respaldo: src/data/paginas/plan-de-relevo.json.
+const pagina = await getPagina('plan-de-relevo');
+
+// Verificado en reelevo-app (enero de 2027): /empresa/plan-relevo (M-105),
+// traspaso en planta (M-106), reconocimiento e informe (M-107), «Si esta persona
+// falta» (M-104), «Grabar los pasos» (M-120), «hacerlo acompañado» (M-121),
+// quién aportó el conocimiento (M-122) y el puesto en el plan (M-123, M-124).
+// La conversion con IA esta apagada (D-86): no nombrarla aqui.
+const faqs: FaqItem[] = pagina.faq.items.map(({ q, a }) => ({ q, a: sinMarcas(a) }));
+const schema = [softwareApplicationSchema(), faqPageSchema(faqs)];
+---
+
+<BaseLayout
+  title={pagina.seo.title}
+  description={pagina.seo.description}
+  canonical="https://www.gmvsolutions.es/plan-de-relevo/"
+  schema={schema}
+  activeNav=""
+  pageType="capacidad"
+>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="eyebrow fade-up">{pagina.hero.antetitulo}</div>
+    <h1 class="fade-up delay-1"><Fragment set:html={conSaltos(pagina.hero.titulo)} />{pagina.hero.tituloDestacado && <> <br> <em>{pagina.hero.tituloDestacado}</em></>}</h1>
+    <p class="fade-up delay-2" set:html={conNegritas(pagina.hero.texto)} />
+    <div class="hero-cta fade-up delay-3" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      {pagina.hero.botones[0] && (
+        <a href={pagina.hero.botones[0].url} class="btn-primary"
+           data-cta data-cta-intent="registro" data-cta-location="hero" data-cta-trigger="04" data-cta-label="Registrarme en REELEVO">{pagina.hero.botones[0].texto}</a>
+      )}
+      {pagina.hero.botones[1] && (
+        <a href={pagina.hero.botones[1].url} class="btn-ghost"
+           data-cta data-cta-intent="navegacion" data-cta-location="hero" data-cta-label="Ver el demo">{pagina.hero.botones[1].texto}</a>
+      )}
+    </div>
+    <Ilustracion escena="transferencia-conocimiento" />
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- EL RIESGO -->
+  <section class="section">
+    <div class="section-inner rel-split">
+      <div class="fade-up">
+        <div class="eyebrow">Antes de que pase</div>
+        <h2 class="section-title">Si esta persona falta, <br><em>¿qué deja de saber hacer la planta?</em></h2>
+        <p class="section-sub">
+          REELEVO lo saca de lo que cada uno hace en planta, no de una lista que alguien rellenó.
+          Ves quién es la única persona que domina un proceso y cuántos se quedarían sin nadie.
+        </p>
+        <p class="section-sub">
+          Y si das de baja a alguien que es el único que sabe algo, te avisa antes de guardarlo.
+        </p>
+      </div>
+      <figure class="rel-fig fade-up delay-1">
+        <Screenshot name="relevo-si-falta" alt="Pantalla «Si esta persona falta» de REELEVO: personas que son las únicas que dominan algún proceso y cuántos se quedarían sin nadie" class="rel-img" layout="pair" />
+        <figcaption>Si esta persona falta · datos de ejemplo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- EL PLAN -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="fade-up">
+        <div class="eyebrow">El plan</div>
+        <h2 class="section-title">Proceso a proceso: <em>quién aprende y cuánto falta</em></h2>
+        <p class="section-sub">
+          Pones la fecha y el plan se abre con los procesos que solo domina esa persona.
+          Para cada uno eliges quién lo aprende, viendo lo que ya sabe hacer.
+        </p>
+      </div>
+
+      <figure class="rel-fig rel-fig--ancha fade-up delay-1">
+        <Screenshot name="relevo-plan" alt="Plan de relevo de una persona en REELEVO: cada proceso con quién lo aprende, los pasos superados y las producciones que le faltan" class="rel-img" layout="single" />
+        <figcaption>Plan de relevo de una persona · datos de ejemplo</figcaption>
+      </figure>
+
+      <ol class="rel-pasos fade-up delay-2">
+        <li>
+          <h3>Verlo</h3>
+          <p>Abre el proceso en la máquina, paso a paso, con foto o vídeo.</p>
+        </li>
+        <li>
+          <h3>Hacerlo acompañado</h3>
+          <p>Lo hace con quien le enseña al lado, que lo confirma desde su móvil.</p>
+        </li>
+        <li>
+          <h3>Aprobar el test</h3>
+          <p>Si el proceso lo lleva, demuestra que ha entendido lo importante.</p>
+        </li>
+        <li>
+          <h3>Hacerlo solo</h3>
+          <p>Las veces que pidas. Solo entonces el proceso cuenta como traspasado.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GRABAR -->
+  <section class="section">
+    <div class="section-inner rel-split rel-split--inv">
+      <div class="fade-up">
+        <div class="eyebrow">Guardar lo que sabe</div>
+        <h2 class="section-title">No escribe un manual. <br><em>Lo graba trabajando.</em></h2>
+        <p class="section-sub">
+          Quien enseña ve en su móvil qué pasos no tienen imagen y los graba: uno a uno, o el trabajo
+          entero, marcando dónde empieza y acaba cada paso.
+        </p>
+        <p class="section-sub">
+          Tú lo revisas antes de que llegue al puesto, y queda escrito quién aportó ese conocimiento.
+        </p>
+      </div>
+      <figure class="rel-fig fade-up delay-1">
+        <Screenshot name="relevo-grabar" alt="Pantalla «Grabar los pasos» de REELEVO: grabar el trabajo entero o cada paso, con los consejos antes de empezar" class="rel-img" layout="pair" />
+        <figcaption>Grabar los pasos · datos de ejemplo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- LO DEMÁS -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="fade-up">
+        <div class="eyebrow">Lo que también resuelve</div>
+        <h2 class="section-title">Un relevo es de personas, <em>no solo de procesos</em></h2>
+      </div>
+      <div class="rel-grid fade-up delay-1">
+        <article>
+          <h3>Quién podría ocupar el puesto</h3>
+          <p>Qué porcentaje del puesto domina ya cada persona y qué le falta para cubrirlo entero.</p>
+        </article>
+        <article>
+          <h3>Con discreción</h3>
+          <p>El plan nace en borrador. La fecha de salida solo la ve quien administra la cuenta, y no se pide ni la edad ni el motivo.</p>
+        </article>
+        <article>
+          <h3>Avisos a tiempo</h3>
+          <p>Si falta algo por traspasar, te avisa cuando quedan 90, 60 y 30 días.</p>
+        </article>
+        <article>
+          <h3>Quien enseña, cuenta</h3>
+          <p>Registra un importe o unos puntos por cada proceso traspasado, y descarga el informe del plan en PDF.</p>
+        </article>
+      </div>
+      <p class="rel-links fade-up delay-2">Va de la mano de: <a href="/gestion-competencias/">matriz de competencias</a> · <a href="/documentacion-procesos/">instrucciones de trabajo</a> · <a href="/casos-de-uso/transferencia-conocimiento/">transferencia de conocimiento</a> · <a href="/blog/relevo-generacional-industria/">guía de relevo generacional</a>.</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <FaqSection items={faqs} />
+
+  <div class="divider"></div>
+
+  <!-- SIGUIENTE PASO -->
+  <section class="cta-section">
+    <div class="cta-eyebrow fade-up">{pagina.ctaFinal.antetitulo}</div>
+    <h3 class="cta-title fade-up delay-1"><Fragment set:html={conSaltos(pagina.ctaFinal.titulo)} />{pagina.ctaFinal.tituloDestacado && <> <em>{pagina.ctaFinal.tituloDestacado}</em></>}</h3>
+    <p class="cta-sub fade-up delay-2" set:html={conNegritas(pagina.ctaFinal.texto)} />
+    <div class="cta-actions fade-up delay-3">
+      {pagina.ctaFinal.botones[0] && (
+        <a href={pagina.ctaFinal.botones[0].url} class="btn-primary"
+           data-cta data-cta-intent="registro" data-cta-location="footer" data-cta-trigger="04" data-cta-label="Registrarme en REELEVO">{pagina.ctaFinal.botones[0].texto}</a>
+      )}
+      {pagina.ctaFinal.botones[1] && (
+        <a href={pagina.ctaFinal.botones[1].url} class="btn-ghost">{pagina.ctaFinal.botones[1].texto}</a>
+      )}
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .rel-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 56px; align-items: center; }
+  .rel-split--inv > :first-child { order: 2; }
+  .rel-split .section-sub + .section-sub { margin-top: 16px; }
+
+  .rel-fig { margin: 0; }
+  .rel-fig--ancha { max-width: 900px; margin: 44px auto 0; }
+  .rel-fig :global(.rel-img) { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 8px; }
+  .rel-fig figcaption { margin-top: 10px; font-size: .85rem; color: var(--gray); }
+
+  .rel-pasos { list-style: none; counter-reset: paso; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .rel-pasos li { counter-increment: paso; border-top: 3px solid var(--orange); padding-top: 16px; }
+  .rel-pasos li::before { content: counter(paso); font-family: 'Oswald', sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--orange-ink); }
+  .rel-pasos h3, .rel-grid h3 { font-family: 'Oswald', sans-serif; font-size: 1.1rem; font-weight: 600; color: var(--white); margin: 6px 0 8px; }
+  .rel-pasos p, .rel-grid p { margin: 0; font-size: .98rem; line-height: 1.65; color: var(--gray); }
+
+  .rel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 56px; margin-top: 40px; }
+  .rel-links { margin: 40px 0 0; color: var(--gray); line-height: 1.7; }
+  .rel-links a { color: var(--orange-ink); font-weight: 500; }
+
+  @media (max-width: 900px) {
+    .rel-split { grid-template-columns: 1fr; gap: 32px; }
+    .rel-split--inv > :first-child { order: 0; }
+    .rel-pasos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) {
+    .rel-pasos, .rel-grid { grid-template-columns: 1fr; }
+  }
+</style>

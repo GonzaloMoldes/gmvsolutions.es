@@ -42,6 +42,7 @@ const schema = [
       "Instrucciones paso a paso con foto y vídeo, abiertas con un QR en la máquina",
       "Registro verificable de ejecución",
       "Monitor de actividad de turno",
+      "Plan de relevo: traspaso de lo que sabe una persona antes de que deje el puesto",
       "Matriz de competencias y polivalencia, con certificaciones",
       "Trazabilidad por pieza y lote",
       "OEE y análisis Lean sobre datos de ejecución",
@@ -182,6 +183,35 @@ schema.push(faqPageSchema(faqs));
             </div>
           </article>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PLAN DE RELEVO ═══ -->
+  <section class="h-sec h-sec--line" id="relevo">
+    <div class="h-wrap">
+      <div class="h-head fade-up">
+        <div>
+          <div class="h-kicker">{home.relevo.antetitulo}</div>
+          <h2 class="h-h2">{home.relevo.titulo}</h2>
+        </div>
+        <p class="h-head-sub" set:html={conNegritas(home.relevo.texto)} />
+      </div>
+      <ol class="h-rel fade-up delay-1">
+        {home.relevo.pasos.map((p) => (
+          <li>
+            <h3>{p.titulo}</h3>
+            <p>{p.texto}</p>
+          </li>
+        ))}
+      </ol>
+      <figure class="h-shot fade-up">
+        <figcaption class="h-shot-bar"><span>{home.relevo.captura}</span><span>Captura real del producto</span></figcaption>
+        <Screenshot name="relevo-plan" alt="Plan de relevo en REELEVO: los procesos de una persona que deja el puesto, quién aprende cada uno y en qué punto va" layout="full" />
+      </figure>
+      <div class="h-actions h-rel-cta">
+        <a href={home.relevo.enlace.url} class="btn-primary"
+           data-cta data-cta-intent="contenido" data-cta-location="mitad" data-cta-label={etiquetaCta(home.relevo.enlace.texto)}>{home.relevo.enlace.texto}</a>
       </div>
     </div>
   </section>
@@ -447,6 +477,14 @@ schema.push(faqPageSchema(faqs));
   .h-st--last p { color: #B9B6AE; }
   .h-st-link { font-family: 'DM Mono', monospace; font-size: .7rem; text-transform: uppercase; text-decoration: none; border-top: 1px dashed var(--border); padding-top: 10px; }
   .h-st--last .h-st-link { color: var(--orange); border-color: #3A3E44; }
+  .h-rel { list-style: none; counter-reset: rel; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+  .h-rel li { counter-increment: rel; border-top: 3px solid var(--orange); padding-top: 18px; }
+  .h-rel li::before { content: counter(rel); font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1.6rem; color: var(--orange-ink); }
+  .h-rel h3 { font-family: 'Oswald', sans-serif; font-size: 1.15rem; margin: 6px 0 8px; }
+  .h-rel p { margin: 0; font-size: .98rem; line-height: 1.6; color: var(--gray); }
+  .h-rel-cta { margin-top: 32px; }
+  @media (max-width: 960px) { .h-rel { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .h-rel { grid-template-columns: 1fr; } }
   .h-shot { margin: 56px 0 0; background: var(--steel); padding: 10px; }
   .h-shot-bar { display: flex; justify-content: space-between; gap: 16px; padding: 4px 6px 10px; font-family: 'DM Mono', monospace; font-size: .7rem; text-transform: uppercase; color: #8A8780; }
   .h-shot :global(img) { width: 100%; height: auto; display: block; }
