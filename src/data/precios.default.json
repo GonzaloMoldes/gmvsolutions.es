@@ -7,7 +7,7 @@
     "antetitulo": "Precio por empresa",
     "titulo": "Pagas por la planta.",
     "tituloDestacado": "No por cada operario.",
-    "texto": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, eliges plan para seguir y lo que hayas montado se conserva. Desde 49€/mes por empresa, con precio visible y sin licencia por usuario.",
+    "texto": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, eliges plan para seguir y lo que hayas montado se conserva. Desde 49€/mes + IVA por empresa, con precio visible y sin licencia por usuario.",
     "ctaPrincipal": {
       "texto": "Registrarme en REELEVO",
       "url": "https://app.gmvsolutions.es/registro"
@@ -22,9 +22,9 @@
       "nombre": "Starter",
       "ambito": "Core operativo",
       "precio": "49€",
-      "sufijo": "/mes",
+      "sufijo": "/mes + IVA",
       "periodo": "Facturación mensual · Sin compromiso",
-      "anual": "o **490 €/año** — dos meses gratis",
+      "anual": "o **490 €/año + IVA** — dos meses gratis",
       "descripcion": "Para equipos que quieren empezar por lo esencial: que el puesto no dependa de memoria, que el relevo entre mejor y que el turno gane estabilidad.",
       "insignia": "",
       "destacado": false,
@@ -96,9 +96,9 @@
       "nombre": "Pro",
       "ambito": "Core + expansión",
       "precio": "129€",
-      "sufijo": "/mes",
+      "sufijo": "/mes + IVA",
       "periodo": "Facturación mensual · Sin compromiso",
-      "anual": "o **1.290 €/año** — dos meses gratis",
+      "anual": "o **1.290 €/año + IVA** — dos meses gratis",
       "descripcion": "Para empresas que además quieren evidencia de cumplimiento, mejora continua y el dato de planta conectado con el resto de sus sistemas.",
       "insignia": "Más popular",
       "destacado": true,
@@ -156,7 +156,7 @@
           "estado": "si"
         },
         {
-          "texto": "SSO, white label y soporte prioritario",
+          "texto": "SSO y soporte prioritario",
           "estado": "no"
         }
       ],
@@ -198,10 +198,6 @@
           "estado": "si"
         },
         {
-          "texto": "White label",
-          "estado": "si"
-        },
-        {
           "texto": "Soporte prioritario",
           "estado": "si"
         },
@@ -231,7 +227,7 @@
       {
         "id": "faq-cuanto-cuesta-reelevo",
         "q": "¿Cuánto cuesta REELEVO?",
-        "a": "49 € al mes por empresa en Starter y 129 € en Pro, o 490 € y 1.290 € al año. Antes tienes 60 días de prueba con el plan Pro completo, sin tarjeta. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use."
+        "a": "49 € al mes por empresa en Starter y 129 € en Pro, o 490 € y 1.290 € al año, más IVA. Antes tienes 60 días de prueba con el plan Pro completo, sin tarjeta. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use."
       },
       {
         "id": "faq-que-pasa-cuando-termina-la-prueba",

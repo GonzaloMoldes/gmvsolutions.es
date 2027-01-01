@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-01",
- "descripcion": "Fin del plan gratuito en la web (D-68 y D-92 de la app): 60 dias de prueba y, al terminar, hay que contratar; los datos se conservan. Sale la tarjeta Free de Precios.",
+ "descripcion": "Fin del plan gratuito en la web (D-68 y D-92 de la app): 60 dias de prueba y, al terminar, hay que contratar; los datos se conservan. Sale la tarjeta Free de Precios. Sale tambien la marca blanca (D-94) y los precios dicen «+ IVA» (D-106).",
  "crear": [],
  "cambios": [
   {
@@ -19,7 +19,7 @@
    "id": "faq-cuanto-cuesta-reelevo",
    "path": "a",
    "from": "Hay un plan gratuito con 3 máquinas, 10 operarios y 5 procesos, pensado para empezar por un puesto. Los planes de pago son 49 € y 129 € al mes por empresa, o 490 € y 1.290 € al año. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use.",
-   "to": "49 € al mes por empresa en Starter y 129 € en Pro, o 490 € y 1.290 € al año. Antes tienes 60 días de prueba con el plan Pro completo, sin tarjeta. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use."
+   "to": "49 € al mes por empresa en Starter y 129 € en Pro, o 490 € y 1.290 € al año, más IVA. Antes tienes 60 días de prueba con el plan Pro completo, sin tarjeta. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use."
   },
   {
    "id": "home",
@@ -31,7 +31,7 @@
    "id": "precios",
    "path": "hero.texto",
    "from": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, tu cuenta pasa al plan gratuito y sigues trabajando. Los planes de pago van desde 49€/mes por empresa, con precio visible y sin licencia por usuario.",
-   "to": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, eliges plan para seguir y lo que hayas montado se conserva. Desde 49€/mes por empresa, con precio visible y sin licencia por usuario."
+   "to": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, eliges plan para seguir y lo que hayas montado se conserva. Desde 49€/mes + IVA por empresa, con precio visible y sin licencia por usuario."
   },
   {
    "id": "precios",
@@ -98,6 +98,36 @@
    "path": "body[_key==\"6518387cff6d\"].contenido[_key==\"627ce67d5d75\"].children[_key==\"6f886a793b74\"].text",
    "from": "El flujo QR está también en el plan gratuito",
    "to": "El flujo QR entra en los 60 días de prueba"
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"f1b650988bcb\"].sufijo",
+   "from": "/mes",
+   "to": "/mes + IVA"
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"0e9fe52a1d6b\"].sufijo",
+   "from": "/mes",
+   "to": "/mes + IVA"
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"f1b650988bcb\"].anual",
+   "from": "o **490 €/año** — dos meses gratis",
+   "to": "o **490 €/año + IVA** — dos meses gratis"
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"0e9fe52a1d6b\"].anual",
+   "from": "o **1.290 €/año** — dos meses gratis",
+   "to": "o **1.290 €/año + IVA** — dos meses gratis"
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"0e9fe52a1d6b\"].caracteristicas[_key==\"3aeeff883781\"].texto",
+   "from": "SSO, white label y soporte prioritario",
+   "to": "SSO y soporte prioritario"
   }
  ],
  "insertar": [],
@@ -108,6 +138,13 @@
    "si": {
     "nombre": "Free",
     "precio": "0€"
+   }
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"1748aaf08d32\"].caracteristicas[_key==\"bb809357cc17\"]",
+   "si": {
+    "texto": "White label"
    }
   }
  ]

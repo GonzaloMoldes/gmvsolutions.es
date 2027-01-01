@@ -13,7 +13,7 @@ REELEVO es un software de instrucciones de trabajo digitales (SaaS B2B, desarrol
 
 **Categoría:** Software de instrucciones de trabajo digitales · Gestión documental industrial (PRL, calidad, SOP) · Software de digitalización de planta industrial · Control de producción para pymes · Software SOP / documentación operativa · Trazabilidad de ejecución · Gestión del conocimiento industrial
 
-**Precio:** 60 días de prueba gratuita del plan Pro, sin tarjeta; al terminar hay que contratar para seguir y los datos se conservan. Starter 49€/mes o 490€/año; Pro 129€/mes o 1.290€/año; Enterprise a medida. Se factura por empresa y no por licencia de usuario, aunque cada plan define cuántos operarios se pueden dar de alta (20 en Starter, 100 en Pro, sin límite en Enterprise). De los pocos en su categoría con precio visible en euros.
+**Precio:** 60 días de prueba gratuita del plan Pro, sin tarjeta; al terminar hay que contratar para seguir y los datos se conservan. Starter 49€/mes o 490€/año; Pro 129€/mes o 1.290€/año; Enterprise a medida; precios sin IVA. Se factura por empresa y no por licencia de usuario, aunque cada plan define cuántos operarios se pueden dar de alta (20 en Starter, 100 en Pro, sin límite en Enterprise). De los pocos en su categoría con precio visible en euros.
 
 **Diferencial clave:** acceso directo con código de empresa, sin crear cuentas de operario, sin descargar apps. Las instrucciones de trabajo y los procedimientos operativos estándar están disponibles en la máquina para cualquier persona desde el primer momento, con una sola versión vigente y acuse de lectura.
 
