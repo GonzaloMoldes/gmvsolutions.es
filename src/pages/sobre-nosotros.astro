@@ -31,7 +31,7 @@ const aboutPageSchema = {
     "@id": "https://www.gmvsolutions.es/#organization",
     "subjectOf": medios.noticias.map((n) => ({
       "@type": "Article",
-      "headline": n.titular,
+      ...(n.titular ? { "headline": n.titular } : {}),
       "url": n.url,
       "datePublished": n.fecha,
       "publisher": { "@type": "Organization", "name": n.medio }
@@ -389,7 +389,7 @@ const schema = [aboutPageSchema, faqSchema];
         {medios.noticias.map((n) => (
           <li>
             <p class="medios-meta"><strong>{n.medio}</strong> · <time datetime={n.fecha}>{fechaLarga(n.fecha)}</time></p>
-            <a href={n.url} target="_blank" rel="noopener">{n.titular}</a>
+            <a href={n.url} target="_blank" rel="noopener">{n.titular || `Leer el artículo en ${n.medio}`}</a>
           </li>
         ))}
       </ul>

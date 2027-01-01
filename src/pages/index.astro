@@ -148,7 +148,7 @@ schema.push(faqPageSchema(faqs));
       </dl>
       <p class="h-medios">
         <span>{home.medios.titulo}</span>
-        {home.medios.noticias.map((n) => <a href={n.url} target="_blank" rel="noopener" title={n.titular}>{n.medio}</a>)}
+        {home.medios.noticias.map((n) => <a href={n.url} target="_blank" rel="noopener" title={n.titular || undefined}>{n.medio}</a>)}
       </p>
     </div>
   </section>

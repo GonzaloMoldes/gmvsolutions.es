@@ -1,0 +1,33 @@
+{
+ "fecha": "2027-01-01",
+ "descripcion": "En los medios (portada y Sobre nosotros). Aplicar despues de publicar en main.",
+ "crear": [],
+ "cambios": [
+  {
+   "id": "home",
+   "path": "medios",
+   "from": null,
+   "to": {
+    "titulo": "En los medios",
+    "noticias": [
+     {
+      "_key": "noticia1",
+      "_type": "noticia",
+      "medio": "ABC",
+      "fecha": "2026-12-14",
+      "url": "https://www.abc.es/economia/adiestrar-ia-ultima-mision-talento-veterano-20261214094825-nt.html"
+     },
+     {
+      "_key": "noticia2",
+      "_type": "noticia",
+      "medio": "Diario Gallego",
+      "titular": "REELEVO, la herramienta gallega para que el relevo generacional en la industria no ponga en riesgo la producción",
+      "fecha": "2026-12-21",
+      "url": "https://diariogallego.es/es/a-coruna/coruna/reelevo-la-herramienta-gallega-para-que-el-relevo-generacional-en-la-industria-no-ponga-en-riesgo-la-produccion"
+     }
+    ]
+   }
+  }
+ ],
+ "insertar": []
+}

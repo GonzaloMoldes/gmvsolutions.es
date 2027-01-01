@@ -40,7 +40,7 @@
     "noticias": [
       {
         "medio": "ABC",
-        "titular": "[Falta el titular de ABC]",
+        "titular": "",
         "fecha": "2026-12-14",
         "url": "https://www.abc.es/economia/adiestrar-ia-ultima-mision-talento-veterano-20261214094825-nt.html"
       },

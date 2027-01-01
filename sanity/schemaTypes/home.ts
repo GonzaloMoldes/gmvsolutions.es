@@ -108,7 +108,7 @@ export const home = defineType({
           name: 'noticia',
           fields: [
             defineField({ name: 'medio', title: 'Medio', type: 'string', validation: (r) => r.required() }),
-            defineField({ name: 'titular', title: 'Titular, tal cual se publicó', type: 'string', validation: (r) => r.required() }),
+            defineField({ name: 'titular', title: 'Titular, tal cual se publicó', type: 'string', description: 'Si se deja vacío, sale «Leer el artículo en…».' }),
             defineField({ name: 'fecha', title: 'Fecha', type: 'date', validation: (r) => r.required() }),
             defineField({ name: 'url', title: 'Enlace', type: 'url', validation: (r) => r.required() }),
           ],
