@@ -35,6 +35,7 @@ const TIPOS = {
   '.hero.ficha': 'dato',
   '.escenas.tarjetas': 'tarjeta',
   '.datos.cifras': 'cifra',
+  '.medios.noticias': 'noticia',
   '.relevo.pasos': 'pasoRelevo',
   '.recorrido.pasos': 'paso',
   '.roles.items': 'perfil',

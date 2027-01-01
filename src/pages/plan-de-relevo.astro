@@ -72,6 +72,18 @@ const schema = [softwareApplicationSchema(), faqPageSchema(faqs)];
 
   <div class="divider"></div>
 
+  <!-- CITA DE PRENSA: literal del articulo enlazado -->
+  <section class="section">
+    <figure class="section-inner rel-cita fade-up">
+      <blockquote cite="https://diariogallego.es/es/a-coruna/coruna/reelevo-la-herramienta-gallega-para-que-el-relevo-generacional-en-la-industria-no-ponga-en-riesgo-la-produccion">
+        «Cuando se jubila un operario veterano no solo se pierde productividad: se pierde la forma segura de hacer el trabajo.»
+      </blockquote>
+      <figcaption><a href="https://diariogallego.es/es/a-coruna/coruna/reelevo-la-herramienta-gallega-para-que-el-relevo-generacional-en-la-industria-no-ponga-en-riesgo-la-produccion" target="_blank" rel="noopener">Diario Gallego</a>, 21 de diciembre de 2026</figcaption>
+    </figure>
+  </section>
+
+  <div class="divider"></div>
+
   <!-- EL PLAN -->
   <section class="section">
     <div class="section-inner">
@@ -220,6 +232,11 @@ const schema = [softwareApplicationSchema(), faqPageSchema(faqs)];
   .rel-fig figcaption { margin-top: 10px; font-size: .85rem; color: var(--gray); }
 
   .rel-nota { margin: 18px 0 0; font-size: .92rem; color: var(--gray); border-left: 3px solid var(--orange); padding-left: 14px; }
+
+  .rel-cita { margin: 0 auto; border-left: 4px solid var(--orange); padding-left: 28px; }
+  .rel-cita blockquote { margin: 0; max-width: 46rem; font-size: clamp(1.25rem, 2.4vw, 1.7rem); line-height: 1.45; font-weight: 500; color: var(--white); }
+  .rel-cita figcaption { margin-top: 16px; color: var(--gray); }
+  .rel-cita a { color: var(--orange-ink); font-weight: 600; }
 
   .rel-pasos { list-style: none; counter-reset: paso; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
   .rel-pasos li { counter-increment: paso; border-top: 3px solid var(--orange); padding-top: 16px; }

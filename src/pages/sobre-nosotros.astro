@@ -2,10 +2,14 @@
 import Icon from '../components/Icon.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Ilustracion from '../components/Ilustracion.astro';
-import { getPagina, conNegritas, conSaltos, sinMarcas } from '../lib/contenido';
+import { getPagina, getHome, conNegritas, conSaltos, sinMarcas } from '../lib/contenido';
 
 // Textos editables desde Sanity (Páginas). Respaldo: src/data/paginas/sobre-nosotros.json.
 const pagina = await getPagina('sobre-nosotros');
+
+// Las noticias son las mismas de la portada (Home > En los medios).
+const { medios } = await getHome();
+const fechaLarga = (f: string) => new Date(`${f}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 const title = pagina.seo.title;
 const description = pagina.seo.description;
@@ -21,6 +25,17 @@ const aboutPageSchema = {
     "@type": "Organization",
     "name": "GMV Solutions",
     "url": "https://www.gmvsolutions.es"
+  },
+  "about": {
+    "@type": "Organization",
+    "@id": "https://www.gmvsolutions.es/#organization",
+    "subjectOf": medios.noticias.map((n) => ({
+      "@type": "Article",
+      "headline": n.titular,
+      "url": n.url,
+      "datePublished": n.fecha,
+      "publisher": { "@type": "Organization", "name": n.medio }
+    }))
   }
 };
 
@@ -361,6 +376,26 @@ const schema = [aboutPageSchema, faqSchema];
   </section>
 
   
+  <div class="divider"></div>
+
+  <!-- EN LOS MEDIOS -->
+  <section class="section" id="medios">
+    <div class="section-inner">
+      <div class="fade-up">
+        <div class="eyebrow">Prensa</div>
+        <h2 class="section-title">{medios.titulo}</h2>
+      </div>
+      <ul class="medios fade-up delay-1">
+        {medios.noticias.map((n) => (
+          <li>
+            <p class="medios-meta"><strong>{n.medio}</strong> · <time datetime={n.fecha}>{fechaLarga(n.fecha)}</time></p>
+            <a href={n.url} target="_blank" rel="noopener">{n.titular}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
   <!-- CTA intermedio (M6b/M6d): la pagina solo ofrecia crear cuenta al final. -->
   <div class="divider"></div>
 
@@ -395,6 +430,12 @@ const schema = [aboutPageSchema, faqSchema];
 </BaseLayout>
 
 <style>
+  .medios { list-style: none; margin: 40px 0 0; padding: 0; border-top: 1px solid var(--border); }
+  .medios li { padding: 24px 0; border-bottom: 1px solid var(--border); }
+  .medios-meta { margin: 0 0 8px; font-size: .95rem; color: var(--gray); }
+  .medios a { font-size: 1.2rem; line-height: 1.45; font-weight: 600; color: var(--white); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 4px; }
+  .medios a:hover { color: var(--orange-ink); }
+
   .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;

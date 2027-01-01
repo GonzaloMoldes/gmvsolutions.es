@@ -18,6 +18,7 @@ export const home = defineType({
     { name: 'seo', title: 'SEO' },
     { name: 'hero', title: 'Portada', default: true },
     { name: 'escenas', title: '§01 Escenas' },
+    { name: 'medios', title: 'En los medios' },
     { name: 'relevo', title: 'Plan de relevo' },
     { name: 'datos', title: '§02 Cifras' },
     { name: 'recorrido', title: '§03 Recorrido' },
@@ -91,6 +92,27 @@ export const home = defineType({
             defineField({ name: 'texto', title: 'Texto', type: 'text', rows: 2 }),
           ],
           preview: { select: { title: 'titulo', subtitle: 'etiqueta' } },
+        })],
+      }),
+    ]),
+
+    seccion('medios', 'En los medios', [
+      defineField({ name: 'titulo', title: 'Título', type: 'string' }),
+      defineField({
+        name: 'noticias',
+        title: 'Noticias',
+        description: 'Salen en la portada (solo el medio) y en «Sobre nosotros» (con titular y fecha).',
+        type: 'array',
+        of: [defineArrayMember({
+          type: 'object',
+          name: 'noticia',
+          fields: [
+            defineField({ name: 'medio', title: 'Medio', type: 'string', validation: (r) => r.required() }),
+            defineField({ name: 'titular', title: 'Titular, tal cual se publicó', type: 'string', validation: (r) => r.required() }),
+            defineField({ name: 'fecha', title: 'Fecha', type: 'date', validation: (r) => r.required() }),
+            defineField({ name: 'url', title: 'Enlace', type: 'url', validation: (r) => r.required() }),
+          ],
+          preview: { select: { title: 'medio', subtitle: 'titular' } },
         })],
       }),
     ]),

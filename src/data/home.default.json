@@ -35,6 +35,23 @@
       }
     ]
   },
+  "medios": {
+    "titulo": "En los medios",
+    "noticias": [
+      {
+        "medio": "ABC",
+        "titular": "[Falta el titular de ABC]",
+        "fecha": "2026-12-14",
+        "url": "https://www.abc.es/economia/adiestrar-ia-ultima-mision-talento-veterano-20261214094825-nt.html"
+      },
+      {
+        "medio": "Diario Gallego",
+        "titular": "REELEVO, la herramienta gallega para que el relevo generacional en la industria no ponga en riesgo la producción",
+        "fecha": "2026-12-21",
+        "url": "https://diariogallego.es/es/a-coruna/coruna/reelevo-la-herramienta-gallega-para-que-el-relevo-generacional-en-la-industria-no-ponga-en-riesgo-la-produccion"
+      }
+    ]
+  },
   "escenas": {
     "antetitulo": "§01 · El día a día",
     "titulo": "Cuatro partes que se repiten en cualquier planta",
