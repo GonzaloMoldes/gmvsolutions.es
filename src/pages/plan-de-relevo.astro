@@ -13,7 +13,9 @@ const pagina = await getPagina('plan-de-relevo');
 // traspaso en planta (M-106), reconocimiento e informe (M-107), «Si esta persona
 // falta» (M-104), «Grabar los pasos» (M-120), «hacerlo acompañado» (M-121),
 // quién aportó el conocimiento (M-122) y el puesto en el plan (M-123, M-124).
-// La conversion con IA esta apagada (D-86): no nombrarla aqui.
+// Conversion con IA (M-94 a M-103): construida y apagada (D-86). Gonzalo decidio el
+// 2027-01-01 anunciarla y activarla al contratar; por eso la nota de activacion,
+// que no se puede quitar mientras siga sin funcionar en la prueba (D-84).
 const faqs: FaqItem[] = pagina.faq.items.map(({ q, a }) => ({ q, a: sinMarcas(a) }));
 const schema = [softwareApplicationSchema(), faqPageSchema(faqs)];
 ---
@@ -133,6 +135,27 @@ const schema = [softwareApplicationSchema(), faqPageSchema(faqs)];
 
   <div class="divider"></div>
 
+  <!-- CONVERTIR CON IA -->
+  <section class="section" id="convertir">
+    <div class="section-inner">
+      <div class="fade-up">
+        <div class="eyebrow">Lo que ya está escrito</div>
+        <h2 class="section-title">Sus documentos, <em>convertidos en procesos con IA</em></h2>
+        <p class="section-sub">
+          Un Word, un PDF o fotos de un papel: la IA los lee y propone el proceso paso a paso. Cada paso
+          dice de qué página sale, y nada llega al puesto hasta que tú lo revisas.
+        </p>
+        <p class="rel-nota">Se activa al contratar Pro o Enterprise; no entra en la prueba gratuita.</p>
+      </div>
+      <figure class="rel-fig rel-fig--ancha fade-up delay-1">
+        <Screenshot name="relevo-convertir" alt="Pantalla «Revisar conversión» de REELEVO: a la izquierda, las notas de una persona; a la derecha, el paso propuesto con la página de la que sale y sus avisos de seguridad" class="rel-img" layout="single" />
+        <figcaption>Revisar una conversión · datos de ejemplo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
   <!-- LO DEMÁS -->
   <section class="section">
     <div class="section-inner">
@@ -195,6 +218,8 @@ const schema = [softwareApplicationSchema(), faqPageSchema(faqs)];
   .rel-fig--ancha { max-width: 900px; margin: 44px auto 0; }
   .rel-fig :global(.rel-img) { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 8px; }
   .rel-fig figcaption { margin-top: 10px; font-size: .85rem; color: var(--gray); }
+
+  .rel-nota { margin: 18px 0 0; font-size: .92rem; color: var(--gray); border-left: 3px solid var(--orange); padding-left: 14px; }
 
   .rel-pasos { list-style: none; counter-reset: paso; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
   .rel-pasos li { counter-increment: paso; border-top: 3px solid var(--orange); padding-top: 16px; }

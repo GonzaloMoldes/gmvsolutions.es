@@ -63,7 +63,7 @@ Acciones que un agente puede ofrecer al usuario sobre REELEVO (URLs estables):
 - [FAQs](https://www.gmvsolutions.es/faqs/) — Preguntas frecuentes sobre producto, implantación, precio y soporte
 
 ### Funcionalidades
-- [Plan de relevo](https://www.gmvsolutions.es/plan-de-relevo/) — Qué procesos se quedan sin nadie si una persona se va, quién aprende cada uno y cuánto falta, comprobado con lo que ejecuta en planta
+- [Plan de relevo](https://www.gmvsolutions.es/plan-de-relevo/) — Qué procesos se quedan sin nadie si una persona se va, quién aprende cada uno y cuánto falta, comprobado con lo que ejecuta en planta. Incluye convertir documentos (Word, PDF, fotos) en procesos por pasos con IA, que se activa al contratar Pro o Enterprise y no entra en la prueba gratuita
 - [Instrucciones de trabajo y gestión documental](https://www.gmvsolutions.es/documentacion-procesos/) — Instrucciones de trabajo digitales en el puesto y gestión documental de PRL, calidad y SOPs, con versión vigente y acuse de lectura
 - [Control de producción](https://www.gmvsolutions.es/control-produccion/) — Registro por operario y máquina, paradas con causa y KPIs diarios sin papel
 - [Gestión de competencias](https://www.gmvsolutions.es/gestion-competencias/) — Matriz de competencias (skill matrix) que se actualiza con la ejecución real

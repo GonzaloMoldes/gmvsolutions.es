@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Plan de relevo: que lo que sabe tu gente se quede | REELEVO",
-    "description": "Plan de relevo para pyme industrial: qué procesos se pierden si alguien se va, quién aprende cada uno y cuánto falta, comprobado en planta."
+    "description": "Plan de relevo para pyme industrial: qué se pierde si alguien se va, quién lo aprende y cuánto falta. Con sus documentos convertidos en procesos con IA."
   },
   "hero": {
     "antetitulo": "Plan de relevo",
@@ -39,7 +39,7 @@
       {
         "id": "faq-relevo-sin-documentar",
         "q": "¿Y si los procesos todavía no están documentados?",
-        "a": "Es lo normal. El plan dice qué pasos no tienen imagen ni vídeo, y quien enseña puede grabarlos desde su móvil mientras trabaja. Lo grabado se revisa antes de llegar al puesto."
+        "a": "Es lo normal. El plan dice qué pasos no tienen imagen ni vídeo, y quien enseña puede grabarlos desde su móvil mientras trabaja. Y si tiene algo en Word, en PDF o en papel, la IA lo convierte en un proceso por pasos. Todo se revisa antes de llegar al puesto."
       },
       {
         "id": "faq-relevo-cuando-empezar",
@@ -54,7 +54,7 @@
       {
         "id": "faq-relevo-en-que-plan",
         "q": "¿En qué plan está?",
-        "a": "Ver qué procesos dependen de una sola persona está en todos los planes. Crear y seguir planes de relevo, en Pro y Enterprise. Los 60 días de prueba son del plan Pro completo, así que puedes montar el primero sin pagar."
+        "a": "Ver qué procesos dependen de una sola persona está en todos los planes. Crear y seguir planes de relevo, en Pro y Enterprise. Los 60 días de prueba son del plan Pro completo, así que puedes montar el primero sin pagar. La conversión de documentos con IA no entra en la prueba: se activa al contratar Pro o Enterprise."
       }
     ]
   },
