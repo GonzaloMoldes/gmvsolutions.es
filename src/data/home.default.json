@@ -241,14 +241,14 @@
       {
         "id": "faq-que-pasa-al-acabar-los-60-dias",
         "q": "¿Qué pasa al acabar los 60 días de prueba?",
-        "a": "Tu cuenta pasa al plan gratuito. No pierdes lo que hayas montado y decides después si te compensa un plan de pago."
+        "a": "Eliges un plan para seguir. Hasta que contrates no se puede entrar en la cuenta, ni desde la web ni desde la planta, pero no se borra nada: al contratar, sigues donde lo dejaste."
       }
     ]
   },
   "ctaFinal": {
     "antetitulo": "¿Quieres verlo en tu planta?",
     "titulo": "Empieza por el puesto que más te tensiona hoy",
-    "texto": "60 días del plan Pro completo, sin tarjeta. Al terminar, tu cuenta pasa al plan gratuito: no pierdes lo que hayas montado.",
+    "texto": "60 días del plan Pro completo, sin tarjeta. Al terminar, eliges plan para seguir; lo que hayas montado se conserva.",
     "ctaPrincipal": {
       "texto": "Empezar gratis con una máquina →",
       "url": "https://app.gmvsolutions.es/registro"

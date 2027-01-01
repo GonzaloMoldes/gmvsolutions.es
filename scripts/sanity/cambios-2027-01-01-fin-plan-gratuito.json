@@ -1,0 +1,114 @@
+{
+ "fecha": "2027-01-01",
+ "descripcion": "Fin del plan gratuito en la web (D-68 y D-92 de la app): 60 dias de prueba y, al terminar, hay que contratar; los datos se conservan. Sale la tarjeta Free de Precios.",
+ "crear": [],
+ "cambios": [
+  {
+   "id": "faq-que-pasa-al-acabar-los-60-dias",
+   "path": "a",
+   "from": "Tu cuenta pasa al plan gratuito. No pierdes lo que hayas montado y decides después si te compensa un plan de pago.",
+   "to": "Eliges un plan para seguir. Hasta que contrates no se puede entrar en la cuenta, ni desde la web ni desde la planta, pero no se borra nada: al contratar, sigues donde lo dejaste."
+  },
+  {
+   "id": "faq-que-pasa-cuando-termina-la-prueba",
+   "path": "a",
+   "from": "Tu cuenta pasa al plan gratuito y sigues trabajando: no pierdes lo que hayas montado ni se te bloquea el acceso. Al registrarte tienes 60 días con el plan Pro completo y sin tarjeta, y cuando terminan te quedas con el plan Free, con sus límites de 3 máquinas, 10 operarios y 5 procesos. Pagas cuando el producto te haya dado motivos, no porque se acabe un contador.",
+   "to": "La cuenta se cierra hasta que elijas un plan. Al registrarte tienes 60 días con el plan Pro completo y sin tarjeta, así que no hay ningún cobro automático. Cuando terminan, no se puede entrar ni desde la web ni desde la planta, pero no se borra nada: al contratar Starter o Pro, sigues donde lo dejaste."
+  },
+  {
+   "id": "faq-cuanto-cuesta-reelevo",
+   "path": "a",
+   "from": "Hay un plan gratuito con 3 máquinas, 10 operarios y 5 procesos, pensado para empezar por un puesto. Los planes de pago son 49 € y 129 € al mes por empresa, o 490 € y 1.290 € al año. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use.",
+   "to": "49 € al mes por empresa en Starter y 129 € en Pro, o 490 € y 1.290 € al año. Antes tienes 60 días de prueba con el plan Pro completo, sin tarjeta. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use."
+  },
+  {
+   "id": "home",
+   "path": "ctaFinal.texto",
+   "from": "60 días del plan Pro completo, sin tarjeta. Al terminar, tu cuenta pasa al plan gratuito: no pierdes lo que hayas montado.",
+   "to": "60 días del plan Pro completo, sin tarjeta. Al terminar, eliges plan para seguir; lo que hayas montado se conserva."
+  },
+  {
+   "id": "precios",
+   "path": "hero.texto",
+   "from": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, tu cuenta pasa al plan gratuito y sigues trabajando. Los planes de pago van desde 49€/mes por empresa, con precio visible y sin licencia por usuario.",
+   "to": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, eliges plan para seguir y lo que hayas montado se conserva. Desde 49€/mes por empresa, con precio visible y sin licencia por usuario."
+  },
+  {
+   "id": "precios",
+   "path": "seo.description",
+   "from": "Precio de REELEVO, software de instrucciones de trabajo para pyme industrial: plan gratuito y desde 49 €/mes por empresa, sin licencia por usuario.",
+   "to": "Precio de REELEVO, software de instrucciones de trabajo para pyme industrial: 60 días de prueba gratuita y desde 49 €/mes por empresa, sin licencia por usuario."
+  },
+  {
+   "id": "precios",
+   "path": "planes[_key==\"f1b650988bcb\"].caracteristicas[_key==\"e1bb76132e45\"].texto",
+   "from": "Todo lo del plan Free",
+   "to": "QR en cada máquina y trabajo guiado paso a paso"
+  },
+  {
+   "id": "pagina-oee",
+   "path": "ctaFinal.nota",
+   "from": "Plan gratuito para empezar · Sin tarjeta",
+   "to": "60 días del plan Pro · Sin tarjeta"
+  },
+  {
+   "id": "articulo-como-digitalizar-instrucciones-de-trabajo",
+   "path": "body[_key==\"46ad0ccc77c4\"].children[_key==\"63480a6bc27e\"].text",
+   "from": " Puedes hacer el piloto entero en el plan gratuito: incluye el flujo QR, 3 máquinas, 10 operarios y 5 procesos de hasta 6 pasos. Si el proceso elegido necesita más pasos, es una pista de que conviene partirlo en dos, como verás en el paso 5. Starter amplía a 12 pasos por proceso y procesos ilimitados; el vídeo y el control de versiones están en Pro. Los límites exactos, en ",
+   "to": " Puedes hacer el piloto entero en los 60 días de prueba, con el plan Pro completo y sin tarjeta. Después, Starter admite 5 máquinas, 20 operarios y procesos ilimitados de hasta 12 pasos; el vídeo y el control de versiones están en Pro. Si el proceso elegido necesita más pasos, es una pista de que conviene partirlo en dos, como verás en el paso 5. Los límites exactos, en "
+  },
+  {
+   "id": "articulo-como-digitalizar-instrucciones-de-trabajo",
+   "path": "body[_key==\"79c7429536f5\"].children[_key==\"fbc9ecbc26b2\"].text",
+   "from": " Cada máquina tiene su QR, que se imprime desde la propia plataforma con el nombre de la máquina y se reimprime cuando la etiqueta se estropea. El código apunta a la máquina, no a un documento, así que sigue valiendo cuando el proceso cambia. La impresión de QR está en todos los planes, incluido el gratuito.",
+   "to": " Cada máquina tiene su QR, que se imprime desde la propia plataforma con el nombre de la máquina y se reimprime cuando la etiqueta se estropea. El código apunta a la máquina, no a un documento, así que sigue valiendo cuando el proceso cambia. La impresión de QR está en todos los planes."
+  },
+  {
+   "id": "articulo-como-digitalizar-instrucciones-de-trabajo",
+   "path": "body[_key==\"6a65aaec7b9a\"].contenido[_key==\"da987ecb463b\"].children[_key==\"29d1265d81cf\"].text",
+   "from": " El plan gratuito de REELEVO incluye el flujo QR, 3 máquinas, 10 operarios y 5 procesos: suficiente para hacer el piloto completo sin pagar nada. ",
+   "to": " La prueba de REELEVO son 60 días del plan Pro completo, sin tarjeta: suficiente para hacer el piloto entero antes de pagar nada. "
+  },
+  {
+   "id": "articulo-digitalizar-conocimiento-planta-industrial",
+   "path": "body[_key==\"637069b95f81\"].contenido[_key==\"8f778c2388c8\"].children[_key==\"180a9841e0e0\"].text",
+   "from": " El plan gratuito cubre 3 máquinas, 10 operarios y 5 procesos, suficiente para documentar tus procesos críticos y comprobar lo único que importa: si un sustituto puede ejecutarlos sin llamar al experto. ",
+   "to": " La prueba son 60 días del plan Pro completo, sin tarjeta: suficiente para documentar tus procesos críticos y comprobar lo único que importa: si un sustituto puede ejecutarlos sin llamar al experto. "
+  },
+  {
+   "id": "articulo-instrucciones-de-trabajo-en-video",
+   "path": "body[_key==\"1b7de0463fdc\"].children[_key==\"c863f39c5400\"].text",
+   "from": " —2 GB en el gratuito, 5 en Starter, 15 en Pro—. Con clips de 90 segundos a 1080p da para bastante, pero si el plan es grabar la planta entera en vídeo, es un número que hay que hacer antes y no después.",
+   "to": " —15 GB en Pro, el primer plan con vídeo—. Con clips de 90 segundos a 1080p da para bastante, pero si el plan es grabar la planta entera en vídeo, es un número que hay que hacer antes y no después."
+  },
+  {
+   "id": "articulo-onboarding-software-pymes",
+   "path": "body[_key==\"7ae2752b8370\"].children[_key==\"f162b291eaa9\"].text",
+   "from": "El que resuelve la parte operativa sin un proyecto de implantación: instrucciones de trabajo en el puesto y registro de lo que ejecuta la persona nueva y con qué autonomía, sin instalación local ni licencia por operario, y con precio público. REELEVO tiene un plan gratuito y planes de pago desde 49 € al mes por empresa, detallados en ",
+   "to": "El que resuelve la parte operativa sin un proyecto de implantación: instrucciones de trabajo en el puesto y registro de lo que ejecuta la persona nueva y con qué autonomía, sin instalación local ni licencia por operario, y con precio público. REELEVO tiene 60 días de prueba gratuita y planes desde 49 € al mes por empresa, detallados en "
+  },
+  {
+   "id": "articulo-onboarding-software-pymes",
+   "path": "faqs[_key==\"bfda6391144c\"].a",
+   "from": "El que resuelve la parte operativa sin un proyecto de implantación: instrucciones de trabajo en el puesto y registro de lo que ejecuta la persona nueva y con qué autonomía, sin instalación local ni licencia por operario, y con precio público. REELEVO tiene un plan gratuito y planes de pago desde 49 € al mes por empresa, detallados en precios.",
+   "to": "El que resuelve la parte operativa sin un proyecto de implantación: instrucciones de trabajo en el puesto y registro de lo que ejecuta la persona nueva y con qué autonomía, sin instalación local ni licencia por operario, y con precio público. REELEVO tiene 60 días de prueba gratuita y planes desde 49 € al mes por empresa, detallados en precios."
+  },
+  {
+   "id": "articulo-qr-instrucciones-de-trabajo",
+   "path": "body[_key==\"6518387cff6d\"].contenido[_key==\"627ce67d5d75\"].children[_key==\"6f886a793b74\"].text",
+   "from": "El flujo QR está también en el plan gratuito",
+   "to": "El flujo QR entra en los 60 días de prueba"
+  }
+ ],
+ "insertar": [],
+ "borrar": [
+  {
+   "id": "precios",
+   "path": "planes[_key==\"958375e1521f\"]",
+   "si": {
+    "nombre": "Free",
+    "precio": "0€"
+   }
+  }
+ ]
+}

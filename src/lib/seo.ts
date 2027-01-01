@@ -95,9 +95,9 @@ export function softwareApplicationSchema() {
     offers: {
       '@type': 'AggregateOffer',
       priceCurrency: 'EUR',
-      lowPrice: '0',
+      lowPrice: '49',
       highPrice: '129',
-      offerCount: '3',
+      offerCount: '2',
       url: `${BASE_URL}/precios/`,
     },
   };

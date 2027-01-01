@@ -1,13 +1,13 @@
 {
   "seo": {
     "title": "Precios del software de instrucciones de trabajo | REELEVO",
-    "description": "Precio de REELEVO, software de instrucciones de trabajo para pyme industrial: plan gratuito y desde 49 €/mes por empresa, sin licencia por usuario."
+    "description": "Precio de REELEVO, software de instrucciones de trabajo para pyme industrial: 60 días de prueba gratuita y desde 49 €/mes por empresa, sin licencia por usuario."
   },
   "hero": {
     "antetitulo": "Precio por empresa",
     "titulo": "Pagas por la planta.",
     "tituloDestacado": "No por cada operario.",
-    "texto": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, tu cuenta pasa al plan gratuito y sigues trabajando. Los planes de pago van desde 49€/mes por empresa, con precio visible y sin licencia por usuario.",
+    "texto": "Empiezas con **60 días del plan Pro completo, sin tarjeta**. Al terminar, eliges plan para seguir y lo que hayas montado se conserva. Desde 49€/mes por empresa, con precio visible y sin licencia por usuario.",
     "ctaPrincipal": {
       "texto": "Registrarme en REELEVO",
       "url": "https://app.gmvsolutions.es/registro"
@@ -18,64 +18,6 @@
     }
   },
   "planes": [
-    {
-      "nombre": "Free",
-      "ambito": "Para empezar",
-      "precio": "0€",
-      "sufijo": "/mes",
-      "periodo": "Gratis · Sin tarjeta · No caduca",
-      "anual": "Antes, **60 días del plan Pro** al registrarte",
-      "descripcion": "Donde aterriza tu cuenta cuando acaba la prueba, y donde puede quedarse. No es una demo con datos de mentira: es la plataforma, con tus máquinas y tus procesos.",
-      "insignia": "",
-      "destacado": false,
-      "caracteristicas": [
-        {
-          "texto": "Hasta 3 máquinas o puestos",
-          "estado": "si"
-        },
-        {
-          "texto": "Hasta 10 operarios dados de alta",
-          "estado": "si"
-        },
-        {
-          "texto": "5 procesos, hasta 6 pasos por proceso",
-          "estado": "si"
-        },
-        {
-          "texto": "Acceso por QR en el puesto, sin cuenta de operario",
-          "estado": "si"
-        },
-        {
-          "texto": "Trabajo guiado paso a paso",
-          "estado": "si"
-        },
-        {
-          "texto": "Impresión de QR de máquina",
-          "estado": "si"
-        },
-        {
-          "texto": "Panel de empresa",
-          "estado": "si"
-        },
-        {
-          "texto": "Estadísticas y exportación CSV",
-          "estado": "no"
-        },
-        {
-          "texto": "Productividad y monitoreo en vivo",
-          "estado": "no"
-        },
-        {
-          "texto": "Mantenimiento y cobertura de turnos",
-          "estado": "no"
-        }
-      ],
-      "cta": {
-        "texto": "Empezar gratis",
-        "url": "https://app.gmvsolutions.es/registro"
-      },
-      "nota": "Sin tarjeta. Empiezas por un puesto"
-    },
     {
       "nombre": "Starter",
       "ambito": "Core operativo",
@@ -104,7 +46,7 @@
           "estado": "si"
         },
         {
-          "texto": "Todo lo del plan Free",
+          "texto": "QR en cada máquina y trabajo guiado paso a paso",
           "estado": "si"
         },
         {
@@ -289,12 +231,12 @@
       {
         "id": "faq-cuanto-cuesta-reelevo",
         "q": "¿Cuánto cuesta REELEVO?",
-        "a": "Hay un plan gratuito con 3 máquinas, 10 operarios y 5 procesos, pensado para empezar por un puesto. Los planes de pago son 49 € y 129 € al mes por empresa, o 490 € y 1.290 € al año. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use."
+        "a": "49 € al mes por empresa en Starter y 129 € en Pro, o 490 € y 1.290 € al año. Antes tienes 60 días de prueba con el plan Pro completo, sin tarjeta. El precio está publicado y no hace falta una llamada comercial para conocerlo: los planes suben según las capacidades que necesites, no según cuánta gente lo use."
       },
       {
         "id": "faq-que-pasa-cuando-termina-la-prueba",
         "q": "¿Qué pasa cuando termina la prueba?",
-        "a": "Tu cuenta pasa al plan gratuito y sigues trabajando: no pierdes lo que hayas montado ni se te bloquea el acceso. Al registrarte tienes 60 días con el plan Pro completo y sin tarjeta, y cuando terminan te quedas con el plan Free, con sus límites de 3 máquinas, 10 operarios y 5 procesos. Pagas cuando el producto te haya dado motivos, no porque se acabe un contador."
+        "a": "La cuenta se cierra hasta que elijas un plan. Al registrarte tienes 60 días con el plan Pro completo y sin tarjeta, así que no hay ningún cobro automático. Cuando terminan, no se puede entrar ni desde la web ni desde la planta, pero no se borra nada: al contratar Starter o Pro, sigues donde lo dejaste."
       },
       {
         "id": "faq-se-paga-por-operario",

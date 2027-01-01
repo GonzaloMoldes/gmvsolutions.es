@@ -9,6 +9,8 @@
 // - "crear": createIfNotExists. Si el documento ya existe, no se toca.
 // - "insertar": solo si el documento sigue en la revision "rev" con la que se
 //   preparo y el texto no esta ya dentro.
+// - "borrar" (opcional): quita un elemento de una lista si sigue teniendo los
+//   valores de "si"; si no, se salta.
 // Cada documento se parchea con ifRevisionID: si cambia entre la lectura y la
 // escritura, Sanity rechaza el parche en vez de sobrescribir.
 import { readFileSync } from 'node:fs';
@@ -53,12 +55,13 @@ const ids = [...new Set([
   ...spec.cambios.map((c) => c.id),
   ...spec.insertar.map((c) => c.id),
   ...spec.crear.map((d) => d._id),
+  ...(spec.borrar ?? []).map((b) => b.id),
 ])];
 const docs = new Map((await client.fetch('*[_id in $ids]', { ids })).map((d) => [d._id, d]));
 
-const resumen = { aplicados: 0, saltados: [], creados: [], yaExistian: [], insertados: 0 };
+const resumen = { aplicados: 0, saltados: [], creados: [], yaExistian: [], insertados: 0, borrados: 0 };
 const porDoc = new Map(); // id -> { set: {}, insert: [] }
-const parche = (id) => porDoc.get(id) ?? porDoc.set(id, { set: {}, insert: [] }).get(id);
+const parche = (id) => porDoc.get(id) ?? porDoc.set(id, { set: {}, insert: [], unset: [] }).get(id);
 
 for (const c of spec.cambios) {
   const doc = docs.get(c.id);
@@ -85,11 +88,23 @@ for (const ins of spec.insertar) {
   resumen.insertados++;
 }
 
+for (const b of spec.borrar ?? []) {
+  const doc = docs.get(b.id);
+  const actual = doc ? leer(doc, b.path) : undefined;
+  if (!actual || !Object.entries(b.si).every(([k, v]) => actual[k] === v)) {
+    resumen.saltados.push(`${b.id} · ${b.path} (${actual ? 'editado desde que se preparo' : 'no existe'})`);
+    continue;
+  }
+  parche(b.id).unset.push(b.path);
+  resumen.borrados++;
+}
+
 for (const d of spec.crear) (docs.has(d._id) ? resumen.yaExistian : resumen.creados).push(d._id);
 
 console.log(`${aplicar ? 'APLICANDO' : 'SIMULACION'} · ${client.config().projectId}/${client.config().dataset}`);
 console.log(`  campos a cambiar: ${resumen.aplicados} en ${[...porDoc.values()].filter((p) => Object.keys(p.set).length).length} documentos`);
 console.log(`  inserciones: ${resumen.insertados}`);
+if (resumen.borrados) console.log(`  elementos a quitar: ${resumen.borrados}`);
 console.log(`  documentos nuevos: ${resumen.creados.join(', ') || '—'}`);
 if (resumen.yaExistian.length) console.log(`  ya existian (no se tocan): ${resumen.yaExistian.join(', ')}`);
 if (resumen.saltados.length) console.log(`  saltados:\n    ${resumen.saltados.join('\n    ')}`);
@@ -107,6 +122,7 @@ for (const [id, p] of porDoc) {
   const ops = [];
   if (Object.keys(p.set).length) ops.push((patch) => patch.set(p.set));
   for (const ins of p.insert) ops.push((patch) => patch.insert('after', ins.insertAfter, ins.items));
+  if (p.unset.length) ops.push((patch) => patch.unset(p.unset));
   const tx = client.transaction();
   ops.forEach((op, i) => {
     const patch = client.patch(id);

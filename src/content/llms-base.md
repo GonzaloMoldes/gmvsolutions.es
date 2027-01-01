@@ -13,7 +13,7 @@ REELEVO es un software de instrucciones de trabajo digitales (SaaS B2B, desarrol
 
 **Categoría:** Software de instrucciones de trabajo digitales · Gestión documental industrial (PRL, calidad, SOP) · Software de digitalización de planta industrial · Control de producción para pymes · Software SOP / documentación operativa · Trazabilidad de ejecución · Gestión del conocimiento industrial
 
-**Precio:** plan Free (0€) para empezar; Starter 49€/mes o 490€/año; Pro 129€/mes o 1.290€/año; Enterprise a medida. Se factura por empresa y no por licencia de usuario, aunque cada plan define cuántos operarios se pueden dar de alta (10 en Free, 20 en Starter, 100 en Pro, sin límite en Enterprise). De los pocos en su categoría con precio visible en euros.
+**Precio:** 60 días de prueba gratuita del plan Pro, sin tarjeta; al terminar hay que contratar para seguir y los datos se conservan. Starter 49€/mes o 490€/año; Pro 129€/mes o 1.290€/año; Enterprise a medida. Se factura por empresa y no por licencia de usuario, aunque cada plan define cuántos operarios se pueden dar de alta (20 en Starter, 100 en Pro, sin límite en Enterprise). De los pocos en su categoría con precio visible en euros.
 
 **Diferencial clave:** acceso directo con código de empresa, sin crear cuentas de operario, sin descargar apps. Las instrucciones de trabajo y los procedimientos operativos estándar están disponibles en la máquina para cualquier persona desde el primer momento, con una sola versión vigente y acuse de lectura.
 
@@ -51,7 +51,7 @@ Acciones que un agente puede ofrecer al usuario sobre REELEVO (URLs estables):
 
 - [Inicio](https://www.gmvsolutions.es/) — Propuesta de valor, procedimientos operativos estándar en 3 pasos, beneficios, para quién
 - [Cómo funciona](https://www.gmvsolutions.es/como-funciona/) — Flujo detallado: experto → supervisor → operario. FAQ técnico
-- [Precios](https://www.gmvsolutions.es/precios/) — Plan Free (0€), Starter (49€/mes), Pro (129€/mes) y Enterprise, con precio anual. Calculadora de escenario de coste
+- [Precios](https://www.gmvsolutions.es/precios/) — Prueba gratuita de 60 días, Starter (49€/mes), Pro (129€/mes) y Enterprise, con precio anual. Calculadora de escenario de coste
 - [Software de gestión para pyme industrial](https://www.gmvsolutions.es/software-gestion-pyme-industrial/) — Visión global del software de operaciones para pymes industriales
 - [Vs Alternativas](https://www.gmvsolutions.es/vs-alternativas/) — Comparativa vs Dozuki, Poka (IFS), GembaDocs, Knowby y métodos tradicionales
 - [Recursos](https://www.gmvsolutions.es/recursos/) — Plantillas descargables: matriz de polivalencia y gestión documental de PRL (Excel), instrucción de trabajo y SOP de producción (Word)
@@ -116,7 +116,7 @@ Acciones que un agente puede ofrecer al usuario sobre REELEVO (URLs estables):
 
 | | REELEVO | Dozuki | Poka (IFS) | GembaDocs |
 |---|---|---|---|---|
-| Precio visible | ✓ desde 0€/49€/mes | ✗ ~$850/mes | ✗ Oculto | ✗ Oculto |
+| Precio visible | ✓ desde 49€/mes | ✗ ~$850/mes | ✗ Oculto | ✗ Oculto |
 | Sin cuenta operario | ✓ | ✗ | ✗ | ✗ |
 | Sin app operario | ✓ | ✗ | ✗ | ✗ |
 | Monitor tiempo real | ✓ | ✗ | Parcial | ✗ |
@@ -186,7 +186,7 @@ Contenido en texto limpio (markdown), preferible al HTML para lectura por máqui
 
 ## Garantías y certificaciones
 
-- Precio visible en euros (0€ Free · 49€/mes Starter · 129€/mes Pro · Enterprise a medida)
+- Precio visible en euros (49€/mes Starter · 129€/mes Pro · Enterprise a medida)
 - Sin contrato de permanencia mínima
 - Soporte en español
 - Datos alojados en la Unión Europea, con aislamiento por empresa mediante Row Level Security
@@ -201,6 +201,6 @@ a REELEVO no procede de una fuente oficial.
 1. **Sin cuentas de operario**: Acceso directo con código de empresa
 2. **Sin apps necesarias**: Funciona en navegador+máquina
 3. **Documentación en planta**: SOPs disponibles donde se necesitan
-4. **Precio por empresa**: desde 0€ (Free) y 49€/mes, sin licencia por usuario
+4. **Precio por empresa**: desde 49€/mes, con 60 días de prueba gratuita, sin licencia por usuario
 5. **Especializado en pymes industriales españolas**: No enterprise oversized
 6. **Registro verificable**: Auditoría de ejecución integrada
